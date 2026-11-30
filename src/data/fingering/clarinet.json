@@ -1,0 +1,544 @@
+{
+  "instrument": "clarinet",
+  "system": "Bb soprano clarinet, Boehm system, written pitch, standard (basic) fingerings. T = left thumb ring/hole; \"octave\": true means the register key (left thumb) is pressed.",
+  "sources": [
+    "http://wfg.woodwind.org/clarinet/cl_bas_1.html",
+    "http://wfg.woodwind.org/clarinet/cl_bas_2.html",
+    "http://wfg.woodwind.org/clarinet/cl_bas_3.html",
+    "http://wfg.woodwind.org/clarinet/cl_fing.html",
+    "https://saxteacheruk.com/tutorials/clarinet-fingering-chart.html",
+    "https://saxteacheruk.com/app/tools/clarinet.js"
+  ],
+  "holes": [
+    "T",
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "notes": {
+    "E3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low E/B key (R4 or L4)"
+      ],
+      "octave": false,
+      "alt": "Either little finger may press the E/B key; alternate hands to avoid sliding",
+      "confidence": "high"
+    },
+    "F3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low F/C key (R4 or L4)"
+      ],
+      "octave": false,
+      "alt": "Either little finger may press the F/C key",
+      "confidence": "high"
+    },
+    "F#3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low F#/C# key (R4 or L4)"
+      ],
+      "octave": false,
+      "alt": "Either little finger may press the F#/C# key",
+      "confidence": "medium"
+    },
+    "G3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G#3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": false,
+      "alt": "Some clarinets have a duplicate G#/D# key for the left little finger",
+      "confidence": "high"
+    },
+    "A3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A#3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "B3": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "L1-3 + R1 + B/F# sliver key (for chromatic passages)",
+      "confidence": "high"
+    },
+    "C4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: C#/G# key"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "D4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "D#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [
+        "R side key: lowest side (trill) key (Eb/Bb)"
+      ],
+      "octave": false,
+      "alt": "T L1 L2 + Eb/Bb sliver key (left hand), or fork T L1 + R1",
+      "confidence": "high"
+    },
+    "E4": {
+      "closed": [
+        "T",
+        "L1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F4": {
+      "closed": [
+        "T"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Thumb hole only",
+      "confidence": "high"
+    },
+    "F#4": {
+      "closed": [
+        "L1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "L1 only, thumb off",
+      "confidence": "high"
+    },
+    "G4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Open G: no fingers",
+      "confidence": "high"
+    },
+    "G#4": {
+      "closed": [],
+      "half": [],
+      "extra": [
+        "L1 side: G# key"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A4": {
+      "closed": [],
+      "half": [],
+      "extra": [
+        "L1: A key"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A#4": {
+      "closed": [],
+      "half": [],
+      "extra": [
+        "L1: A key"
+      ],
+      "octave": true,
+      "alt": "Register key + A key, thumb hole open. For clearer tone some players add one of the top right-hand side keys",
+      "confidence": "high"
+    },
+    "B4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low E/B key (R4 or L4)"
+      ],
+      "octave": true,
+      "alt": "Low E fingering + register key; either little finger on the E/B key",
+      "confidence": "high"
+    },
+    "C5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low F/C key (R4 or L4)"
+      ],
+      "octave": true,
+      "alt": "Low F fingering + register key; either little finger on the F/C key",
+      "confidence": "high"
+    },
+    "C#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "pinky: low F#/C# key (R4 or L4)"
+      ],
+      "octave": true,
+      "alt": "Low F# fingering + register key",
+      "confidence": "medium"
+    },
+    "D5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low G fingering + register key",
+      "confidence": "high"
+    },
+    "D#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": true,
+      "alt": "Low G# fingering + register key",
+      "confidence": "high"
+    },
+    "E5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low A fingering + register key",
+      "confidence": "high"
+    },
+    "F5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low A# fingering + register key",
+      "confidence": "high"
+    },
+    "F#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "L1-3 + R1 + B/F# sliver key, + register key",
+      "confidence": "high"
+    },
+    "G5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low C fingering + register key",
+      "confidence": "high"
+    },
+    "G#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: C#/G# key"
+      ],
+      "octave": true,
+      "alt": "Low C# fingering + register key",
+      "confidence": "high"
+    },
+    "A5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low D fingering + register key",
+      "confidence": "high"
+    },
+    "A#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [
+        "R side key: lowest side (trill) key (Eb/Bb)"
+      ],
+      "octave": true,
+      "alt": "T L1 L2 + Eb/Bb sliver key, + register key; or fork T L1 + R1",
+      "confidence": "high"
+    },
+    "B5": {
+      "closed": [
+        "T",
+        "L1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Low E4 fingering + register key",
+      "confidence": "high"
+    },
+    "C6": {
+      "closed": [
+        "T"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "alt": "Thumb + register key only",
+      "confidence": "high"
+    },
+    "C#6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": true,
+      "confidence": "high"
+    },
+    "D6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": true,
+      "confidence": "high"
+    },
+    "D#6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3",
+        "R2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": true,
+      "alt": "WFG basic: R1 + B/F# sliver key instead of R2 (also R3 instead of R2 in some charts)",
+      "confidence": "medium"
+    },
+    "E6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": true,
+      "confidence": "high"
+    },
+    "F6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: C#/G# key",
+        "R4: G#/D# key (Ab/Eb key)"
+      ],
+      "octave": true,
+      "confidence": "high"
+    }
+  },
+  "notes_on_conflicts": "WFG basic charts and the SaxTeacher UK interactive chart (data file clarinet.js) agree on E3-F6 except: (1) F#3 and C#5 - SaxTeacher lists the F#/C# pinky key with R3 lifted; WFG (and the way the Boehm F#/C# key works) has all six holes closed plus the F#/C# key. WFG stored; the SaxTeacher entry looks like a data error (medium only because the sources differ). (2) D#6 - WFG basic: T R L2 L3 R1 + B/F# sliver + Ab/Eb key (lists L2 L3 R2 + Ab/Eb as an option); SaxTeacher standard: L2 L3 R2 + Ab/Eb. The simpler R2 version is stored, WFG version in alt (medium). (3) Low E/F/F# pinky keys: WFG lists the left-hand key first for E, the right-hand key first for F/F#; SaxTeacher lists right-hand first. Stored as \"R4 or L4\". (4) Throat A#4: both sources = A key + register key, thumb hole open. D#4/A#5: both list the lowest right-hand side key as standard, sliver key as alternate."
+}

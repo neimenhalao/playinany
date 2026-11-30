@@ -1,0 +1,341 @@
+{
+  "instrument": "horn",
+  "system": "French horn in F, written pitch (sounds a perfect fifth lower). valves.F = single F horn (or double horn with thumb up); valves.Bb = Bb side of a double horn with the thumb trigger pressed (T); valves.double = the standard double-horn choice (F side through G4, Bb side from G#4 upward, the switch point taught in many band methods). \"0\" = open; digits = valves 1 (index), 2 (middle), 3 (ring).",
+  "sources": [
+    "https://www.noteatlas.org/instruments/french-horn/fingering-chart/",
+    "https://www.teoriamusical.com.es/en/music-dictionary/instruments/horn-notes/",
+    "https://en.wikibooks.org/wiki/Horn/General/Fingering_Chart",
+    "https://upload.wikimedia.org/wikipedia/commons/4/43/Fingering_chart.png"
+  ],
+  "holes": [],
+  "notes": {
+    "F#3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T123",
+        "double": "2"
+      },
+      "alt": "3rd partial on the F side; Bb side T123",
+      "confidence": "high"
+    },
+    "G3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T13",
+        "double": "0"
+      },
+      "alt": "Open on the F side (3rd partial); same open fingering as C4, E4, G4 on higher partials",
+      "confidence": "high"
+    },
+    "G#3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "23",
+        "Bb": "T23",
+        "double": "23"
+      },
+      "confidence": "high"
+    },
+    "A3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "12",
+        "Bb": "T12",
+        "double": "12"
+      },
+      "alt": "3 can replace 1-2",
+      "confidence": "high"
+    },
+    "A#3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "1",
+        "Bb": "T1",
+        "double": "1"
+      },
+      "confidence": "high"
+    },
+    "B3": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T2",
+        "double": "2"
+      },
+      "confidence": "high"
+    },
+    "C4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T0",
+        "double": "0"
+      },
+      "alt": "Open; same fingering as G3, E4, G4 (different partials)",
+      "confidence": "high"
+    },
+    "C#4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "12",
+        "Bb": "T23",
+        "double": "12"
+      },
+      "confidence": "high"
+    },
+    "D4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "1",
+        "Bb": "T12",
+        "double": "1"
+      },
+      "confidence": "high"
+    },
+    "D#4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T1",
+        "double": "2"
+      },
+      "confidence": "high"
+    },
+    "E4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T2",
+        "double": "0"
+      },
+      "alt": "Open on F side; same fingering as C4 and G4",
+      "confidence": "high"
+    },
+    "F4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "1",
+        "Bb": "T0",
+        "double": "1"
+      },
+      "alt": "Concert-Bb tuning note on horn; Bb side alt T0",
+      "confidence": "high"
+    },
+    "F#4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T12",
+        "double": "2"
+      },
+      "confidence": "high"
+    },
+    "G4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T1",
+        "double": "0"
+      },
+      "alt": "Open on F side; same fingering as C4/E4, higher partial",
+      "confidence": "high"
+    },
+    "G#4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "23",
+        "Bb": "T23",
+        "double": "T23"
+      },
+      "alt": "Bb side: some charts use T2 instead of T23 (NoteAtlas)",
+      "confidence": "medium"
+    },
+    "A4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "12",
+        "Bb": "T12",
+        "double": "T12"
+      },
+      "alt": "Bb side: some charts use T0 (open Bb horn) instead of T12 (NoteAtlas)",
+      "confidence": "medium"
+    },
+    "A#4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "1",
+        "Bb": "T1",
+        "double": "T1"
+      },
+      "confidence": "high"
+    },
+    "B4": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T2",
+        "double": "T2"
+      },
+      "confidence": "high"
+    },
+    "C5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T0",
+        "double": "T0"
+      },
+      "alt": "Open; same fingering as G4 and E5/G5, higher partial",
+      "confidence": "high"
+    },
+    "C#5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "12",
+        "Bb": "T23",
+        "double": "T23"
+      },
+      "alt": "F side: some charts use 2 instead of 1-2 (NoteAtlas; Wikibooks lists both)",
+      "confidence": "medium"
+    },
+    "D5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T12",
+        "double": "T12"
+      },
+      "alt": "F side open (9th partial); same F fingering as C5/E5",
+      "confidence": "high"
+    },
+    "D#5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T1",
+        "double": "T1"
+      },
+      "confidence": "high"
+    },
+    "E5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T2",
+        "double": "T2"
+      },
+      "alt": "F side open; same F fingering as C5/D5/G5, higher partial",
+      "confidence": "high"
+    },
+    "F5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "1",
+        "Bb": "T0",
+        "double": "T0"
+      },
+      "alt": "Same Bb-side fingering (T0) as C5 and G5, different partial",
+      "confidence": "high"
+    },
+    "F#5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "2",
+        "Bb": "T2",
+        "double": "T2"
+      },
+      "confidence": "high"
+    },
+    "G5": {
+      "closed": [],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "valves": {
+        "F": "0",
+        "Bb": "T0",
+        "double": "T0"
+      },
+      "alt": "Open on both sides; same fingering as C5/F5 (T0), higher partial",
+      "confidence": "high"
+    }
+  },
+  "notes_on_conflicts": "F-side fingerings agree in all three sources (NoteAtlas, teoriamusical.com.es, Wikibooks chart image) except C#5: Wikibooks and teoriamusical give 1-2, NoteAtlas gives 2 (Wikibooks shows both); 1-2 stored. Bb-side (thumb) fingerings agree except G#4 and A4: Wikibooks and teoriamusical use T23 and T12 (same partial as the F side), NoteAtlas uses T2 and T0; the majority version is stored, the other in alt. Where to switch from F to Bb side on a double horn varies by teacher (G#4 per NoteAtlas; C#5 or later in some methods), so valves.F and valves.Bb are both always given. Note: teoriamusical describes a thumb layout where the thumb is pressed for the F side; only its valve numbers were used. The horn uses the same fingering for several notes on different partials (e.g. open = G3, C4, E4, G4, C5, E5, G5 on the F side), so the lip/ear chooses the note - see alt."
+}

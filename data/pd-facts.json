@@ -1,0 +1,1104 @@
+{
+ "jingle-bells": {
+  "title": "Jingle Bells",
+  "melody_name": "The One Horse Open Sleigh",
+  "composer": [
+   {
+    "name": "James Lord Pierpont",
+    "born": 1822,
+    "died": 1893,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "James Lord Pierpont",
+    "born": 1822,
+    "died": 1893,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1857,
+   "where": "\"The One Horse Open Sleigh\", Oliver Ditson & Co., Boston, 16 Sept 1857; republished 1859 as \"Jingle Bells; or, The One Horse Open Sleigh\""
+  },
+  "melody_version_note": "The 1857 chorus melody differs from the tune sung today (Wikipedia shows the 1857 chorus as images); the familiar simpler chorus is the later/folk-process form. Same tune US/UK.",
+  "us_pd": "yes - published 1857",
+  "eu_pd": "yes - Pierpont died 1893",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Jingle_Bells"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Jingle_Bells_(Pierpont,_James)",
+  "notes": "No <score> block on any checked Wikipedia (en/de/fr/it/nl/sv/es/pl/cy/uk). References are ABC from John Chambers' tune collection (no license stated). pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "silent-night": {
+  "title": "Silent Night / Stille Nacht",
+  "melody_name": "Stille Nacht",
+  "composer": [
+   {
+    "name": "Franz Xaver Gruber",
+    "born": 1787,
+    "died": 1863,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Joseph Mohr",
+    "born": 1792,
+    "died": 1848,
+    "role": "original words"
+   },
+   {
+    "name": "John Freeman Young",
+    "born": 1820,
+    "died": 1885,
+    "role": "English translation"
+   }
+  ],
+  "first_published": {
+   "year": 1833,
+   "where": "first performed 24 Dec 1818 Oberndorf; first printed 1833 (per Wikipedia infobox)"
+  },
+  "melody_version_note": "The commonly sung melody differs slightly from Gruber's autograph versions (folk-process 'Tyrolean' form spread by the Zillertal singers). Same tune worldwide.",
+  "us_pd": "yes - published 1833",
+  "eu_pd": "yes - Gruber d.1863, Mohr d.1848, Young d.1885",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Silent_Night"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Stille_Nacht,_heilige_Nacht,_H.145_(Gruber,_Franz_Xaver)",
+  "notes": "Translator John Freeman Young and dates are from general knowledge, not re-checked in a fetched source. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "deck-the-halls": {
+  "title": "Deck the Halls",
+  "melody_name": "Nos Galan",
+  "composer": [
+   {
+    "name": "Traditional Welsh",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Thomas Oliphant",
+    "born": 1799,
+    "died": 1880,
+    "role": "English words"
+   }
+  ],
+  "first_published": {
+   "year": 1794,
+   "where": "melody 'Nos Galan' first published by harpist Edward Jones (1794); English words by Oliphant in John Thomas's Welsh Melodies vol. 2, 1862"
+  },
+  "melody_version_note": "Same tune US/UK; title was singular 'Deck the Hall' until c.1892.",
+  "us_pd": "yes - melody 1794, words 1862",
+  "eu_pd": "yes - traditional tune; Oliphant d.1880",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Deck_the_Halls"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Deck_the_Hall_with_Boughs_of_Holly_(Folk_Songs,_Welsh)",
+  "notes": "Oliphant life dates from general knowledge. Blind Parry 1781 harp collection is cited in the Nos Galan ABC header as an older source - not verified. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "o-come-all-ye-faithful": {
+  "title": "O Come, All Ye Faithful (Adeste Fideles)",
+  "melody_name": "Adeste Fideles",
+  "composer": [
+   {
+    "name": "John Francis Wade",
+    "born": 1711,
+    "died": 1786,
+    "role": "composer (attributed)"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "John Francis Wade",
+    "born": 1711,
+    "died": 1786,
+    "role": "original words (Latin, attributed)"
+   },
+   {
+    "name": "Frederick Oakeley",
+    "born": 1802,
+    "died": 1880,
+    "role": "English translation"
+   }
+  ],
+  "first_published": {
+   "year": 1751,
+   "where": "Wade manuscript dated 1751 (Stonyhurst College); earliest printed version in a book published by Wade"
+  },
+  "melody_version_note": "Same tune US/UK; refrain details vary slightly between hymnals.",
+  "us_pd": "yes - 18th century",
+  "eu_pd": "yes - all authors died before 1900",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful"
+  ],
+  "pd_scan": null,
+  "notes": "Authorship also attributed to John Reading, King John IV of Portugal or Cistercian monks."
+ },
+ "joy-to-the-world": {
+  "title": "Joy to the World",
+  "melody_name": "Antioch",
+  "composer": [
+   {
+    "name": "Lowell Mason",
+    "born": 1792,
+    "died": 1872,
+    "role": "arranger"
+   },
+   {
+    "name": "George Frideric Handel",
+    "born": 1685,
+    "died": 1759,
+    "role": "attributed source of melodic fragments"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Isaac Watts",
+    "born": 1674,
+    "died": 1748,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1836,
+   "where": "Mason, Occasional Psalm and Hymn Tunes (1836); present arrangement The National Psalmist, Boston 1848"
+  },
+  "melody_version_note": "Antioch is the US/UK standard; Mason's 1848 version is the one sung today.",
+  "us_pd": "yes - published 1836/1848",
+  "eu_pd": "yes - Mason d.1872, Watts d.1748",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Joy_to_the_World"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Joy_to_the_World_(Mason,_Lowell)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "hark-the-herald-angels-sing": {
+  "title": "Hark! The Herald Angels Sing",
+  "melody_name": "Mendelssohn (from Festgesang, 'Vaterland, in deinen Gauen')",
+  "composer": [
+   {
+    "name": "Felix Mendelssohn",
+    "born": 1809,
+    "died": 1847,
+    "role": "composer"
+   },
+   {
+    "name": "William Hayman Cummings",
+    "born": 1831,
+    "died": 1915,
+    "role": "adapter"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Charles Wesley",
+    "born": 1707,
+    "died": 1788,
+    "role": "original words"
+   },
+   {
+    "name": "George Whitefield",
+    "born": 1714,
+    "died": 1770,
+    "role": "adapter"
+   }
+  ],
+  "first_published": {
+   "year": 1840,
+   "where": "Mendelssohn, Festgesang zum Gutenbergfest (1840); Cummings adapted it to Wesley's words in 1855"
+  },
+  "melody_version_note": "Same tune US/UK; UK often adds Willcocks descant (copyrighted, avoid).",
+  "us_pd": "yes - 1840/1855",
+  "eu_pd": "yes - Mendelssohn d.1847, Cummings d.1915, Wesley d.1788",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Hark!_The_Herald_Angels_Sing_(Cummings,_William_Hayman)",
+  "notes": "Cummings/Whitefield life dates from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "o-christmas-tree": {
+  "title": "O Christmas Tree / O Tannenbaum",
+  "melody_name": "Lauriger Horatius (old student song tune)",
+  "composer": [
+   {
+    "name": "Traditional German",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Ernst Anschütz",
+    "born": 1780,
+    "died": 1861,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1824,
+   "where": "Anschütz's Christmas text, 1824 (Leipzig)"
+  },
+  "melody_version_note": "Tune is the folk melody of 'Lauriger Horatius'; earlier publications used other tunes (Zarnack's 'Zimmermannsgeselle' tune). Same tune US/UK.",
+  "us_pd": "yes - 1824 and older",
+  "eu_pd": "yes - Anschütz d.1861; melody traditional",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/O_Tannenbaum"
+  ],
+  "pd_scan": null,
+  "notes": ""
+ },
+ "away-in-a-manger": {
+  "title": "Away in a Manger",
+  "melody_name": "Mueller",
+  "composer": [
+   {
+    "name": "James Ramsey Murray",
+    "born": 1841,
+    "died": 1905,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Anonymous (American)",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1887,
+   "where": "Murray, Dainty Songs for Little Lads and Lasses (1887), as 'Luther's Cradle Hymn'"
+  },
+  "melody_version_note": "US: 'Mueller' (Murray 1887). UK/Ireland/Canada: 'Cradle Song' by William J. Kirkpatrick (1895). Murray's 1887 print has only 2 verses; 3rd verse appeared 1892.",
+  "us_pd": "yes - 1887",
+  "eu_pd": "yes - Murray d.1905; words anonymous 1880s",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Away_in_a_Manger"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Away_in_a_Manger_(Murray,_James_Ramsey)",
+  "notes": "The jc ABC file Away_In_a_Manger.abc was NOT used: it is set to 'The Ash Grove'. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "god-rest-ye-merry-gentlemen": {
+  "title": "God Rest Ye Merry, Gentlemen",
+  "melody_name": "God Rest You Merry (traditional English)",
+  "composer": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1833,
+   "where": "popularised by William Sandys, Christmas Carols Ancient and Modern (1833); earlier text in Roxburghe Collection"
+  },
+  "melody_version_note": "Minor-key 'London' tune is standard US/UK; a different 'Cornish' tune also exists.",
+  "us_pd": "yes - traditional, printed 1833",
+  "eu_pd": "yes - traditional",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Christmas_Carols,_Ancient_and_Modern_(Sandys,_William)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "the-first-noel": {
+  "title": "The First Noel",
+  "melody_name": "The First Nowell",
+  "composer": [
+   {
+    "name": "Traditional (Cornish)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "Davies Gilbert",
+    "born": 1767,
+    "died": 1839,
+    "role": "arranger/editor"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Traditional",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1823,
+   "where": "Carols Ancient and Modern (1823) and Gilbert and Sandys Carols (1833)"
+  },
+  "melody_version_note": "Common harmonisation is John Stainer's (1871). Same tune US/UK.",
+  "us_pd": "yes - 1823/1833",
+  "eu_pd": "yes - traditional; Gilbert d.1839",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/The_First_Noel"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Some_Ancient_Christmas_Carols_(Gilbert,_Davies)",
+  "notes": "Stainer 1871 harmonisation and Gilbert dates from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "o-little-town-of-bethlehem": {
+  "title": "O Little Town of Bethlehem",
+  "melody_name": "St. Louis",
+  "composer": [
+   {
+    "name": "Lewis H. Redner",
+    "born": 1830,
+    "died": 1908,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Phillips Brooks",
+    "born": 1835,
+    "died": 1893,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1868,
+   "where": "written 1868; text first printed in The Sunday School Service and Hymn Book (Diocese of Ohio)"
+  },
+  "melody_version_note": "US/Canada: 'St. Louis' (Redner). UK/Ireland: 'Forest Green' (folk tune arr. Vaughan Williams, English Hymnal 1906 - VW d.1958, so his harmonisation is not EU-PD; use St. Louis).",
+  "us_pd": "yes - 1868",
+  "eu_pd": "yes - Redner d.1908, Brooks d.1893",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem"
+  ],
+  "pd_scan": "https://imslp.org/wiki/O_Little_Town_of_Bethlehem_(Redner,_Lewis_H.)",
+  "notes": "Year of first printing of Redner's tune not confirmed (often given as 1868 leaflet / 1874 hymnal). pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "good-king-wenceslas": {
+  "title": "Good King Wenceslas",
+  "melody_name": "Tempus adest floridum",
+  "composer": [
+   {
+    "name": "Traditional (Piae Cantiones)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "John Mason Neale",
+    "born": 1818,
+    "died": 1866,
+    "role": "original words"
+   },
+   {
+    "name": "Thomas Helmore",
+    "born": 1811,
+    "died": 1890,
+    "role": "music editor"
+   }
+  ],
+  "first_published": {
+   "year": 1853,
+   "where": "Neale & Helmore, Carols for Christmas-tide (1853); tune from Piae Cantiones (1582)"
+  },
+  "melody_version_note": "Same tune US/UK.",
+  "us_pd": "yes - 1582/1853",
+  "eu_pd": "yes - Neale d.1866, Helmore d.1890",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Good_King_Wenceslas"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Piae_Cantiones_(Anonymous)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "we-three-kings": {
+  "title": "We Three Kings",
+  "melody_name": "Three Kings of Orient (Kings of Orient)",
+  "composer": [
+   {
+    "name": "John Henry Hopkins Jr.",
+    "born": 1820,
+    "died": 1891,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "John Henry Hopkins Jr.",
+    "born": 1820,
+    "died": 1891,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1863,
+   "where": "written 1857; published 1863 in Hopkins's Carols, Hymns, and Songs"
+  },
+  "melody_version_note": "Same tune US/UK.",
+  "us_pd": "yes - 1863",
+  "eu_pd": "yes - Hopkins d.1891",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/We_Three_Kings"
+  ],
+  "pd_scan": "https://imslp.org/wiki/We_Three_Kings_(Hopkins_Jr.,_John_Henry)",
+  "notes": "Hopkins life dates and book title from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "angels-we-have-heard-on-high": {
+  "title": "Angels We Have Heard on High",
+  "melody_name": "Gloria",
+  "composer": [
+   {
+    "name": "Traditional French",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "Edward Shippen Barnes",
+    "born": 1887,
+    "died": 1958,
+    "role": "arranger"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Anonymous French ('Les Anges dans nos campagnes')",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   },
+   {
+    "name": "James Chadwick",
+    "born": 1813,
+    "died": 1882,
+    "role": "English translation"
+   }
+  ],
+  "first_published": {
+   "year": 1862,
+   "where": "Chadwick's English paraphrase 1862; French carol older (19th c.)"
+  },
+  "melody_version_note": "US: 'Gloria' as arranged by Edward Shippen Barnes. UK usually sings 'Angels from the Realms of Glory' to a related tune 'Iris'.",
+  "us_pd": "yes - traditional melody printed in the 19th c. (Barnes's harmonisation is later; use melody only)",
+  "eu_pd": "yes - melody traditional; NOTE Barnes (d.1958) arrangement/harmony is NOT EU-PD, so copy the melody only and check it against a pre-1931 print",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High"
+  ],
+  "pd_scan": null,
+  "notes": "The Wikipedia <score> is labelled 'arr.: Edward Shippen Barnes' (SATB). Barnes and Chadwick life dates from general knowledge."
+ },
+ "ding-dong-merrily-on-high": {
+  "title": "Ding Dong Merrily on High",
+  "melody_name": "Branle de l'Official",
+  "composer": [
+   {
+    "name": "Thoinot Arbeau (Jehan Tabourot)",
+    "born": 1519,
+    "died": 1595,
+    "role": "composer/collector (dance tune)"
+   },
+   {
+    "name": "Charles Wood",
+    "born": 1866,
+    "died": 1926,
+    "role": "arranger (harmonisation)"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "George Ratcliffe Woodward",
+    "born": 1848,
+    "died": 1934,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1924,
+   "where": "carol: Woodward, The Cambridge Carol-Book (1924); tune: Arbeau, Orchésographie (1589)"
+  },
+  "melody_version_note": "Same tune US/UK.",
+  "us_pd": "yes - published 1924",
+  "eu_pd": "yes - Woodward d.1934, Wood d.1926",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Ding_Dong_Merrily_on_High"
+  ],
+  "pd_scan": "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/Images/Woodward-Cambridge/table_of_contents.htm",
+  "notes": "Wikipedia gives Arbeau's death as 1593 in this article (other sources 1595). Charles Wood harmonisation credit from general knowledge. pd_scan: Cambridge Carol-Book scans, link taken from the Wikipedia article (not opened)."
+ },
+ "what-child-is-this": {
+  "title": "What Child Is This?",
+  "melody_name": "Greensleeves",
+  "composer": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "William Chatterton Dix",
+    "born": 1837,
+    "died": 1898,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1871,
+   "where": "Dix's text (1865) set to Greensleeves in 1871 (Christmas Carols New and Old); tune registered 1580"
+  },
+  "melody_version_note": "Greensleeves has several variants (raised/natural 6th and 7th); hymnals use the Stainer 1871 form.",
+  "us_pd": "yes - 1580/1871",
+  "eu_pd": "yes - Dix d.1898",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/What_Child_Is_This%3F",
+   "https://en.wikipedia.org/wiki/Greensleeves"
+  ],
+  "pd_scan": "https://imslp.org/wiki/What_Child_Is_This%3F_(Stainer,_John)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "auld-lang-syne": {
+  "title": "Auld Lang Syne",
+  "melody_name": "Auld Lang Syne (pentatonic tune)",
+  "composer": [
+   {
+    "name": "Traditional Scottish",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Robert Burns",
+    "born": 1759,
+    "died": 1796,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1799,
+   "where": "George Thomson, Select Songs of Scotland vol. 2, Edinburgh 1799 (first documented use of today's tune)"
+  },
+  "melody_version_note": "Burns's own 1788 Scots Musical Museum tune differs; the 1799 Thomson tune is the standard everywhere.",
+  "us_pd": "yes - 1799",
+  "eu_pd": "yes - Burns d.1796",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Auld_Lang_Syne"
+  ],
+  "pd_scan": null,
+  "notes": "Mutopia file is a Horetzky guitar arrangement (not a plain melody)."
+ },
+ "i-saw-three-ships": {
+  "title": "I Saw Three Ships",
+  "melody_name": "",
+  "composer": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Traditional English (Sandys version)",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1833,
+   "where": "William Sandys, Christmas Carols Ancient and Modern (1833); earlier 17th-c. printing"
+  },
+  "melody_version_note": "Common 6/8 tune is the same US/UK.",
+  "us_pd": "yes - 1833",
+  "eu_pd": "yes - traditional",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/I_Saw_Three_Ships"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Christmas_Carols,_Ancient_and_Modern_(Sandys,_William)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "o-come-o-come-emmanuel": {
+  "title": "O Come, O Come, Emmanuel",
+  "melody_name": "Veni Emmanuel",
+  "composer": [
+   {
+    "name": "Anonymous (15th-c. French processional 'Bone Jesu dulcis cunctis')",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "Thomas Helmore",
+    "born": 1811,
+    "died": 1890,
+    "role": "adapter"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Anonymous Latin",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   },
+   {
+    "name": "John Mason Neale",
+    "born": 1818,
+    "died": 1866,
+    "role": "English translation"
+   }
+  ],
+  "first_published": {
+   "year": 1851,
+   "where": "text+tune first combined in the Hymnal Noted (1851); Latin text first printed 1710"
+  },
+  "melody_version_note": "Same tune US/UK. Text: many hymnals use mixed versions (Neale 1851, Hymns A&M 1861, Hymnal 1940 - the 1940 parts may be copyrighted).",
+  "us_pd": "yes - 1851",
+  "eu_pd": "yes - Helmore d.1890, Neale d.1866",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel"
+  ],
+  "pd_scan": "https://imslp.org/wiki/O_Come,_O_Come_Emmanuel_(Helmore,_Thomas)",
+  "notes": "Mutopia header says 'arr. Thomas Helmore, 1856'; Wikipedia says tune and text combined in Hymnal Noted 1851. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "the-holly-and-the-ivy": {
+  "title": "The Holly and the Ivy",
+  "melody_name": "",
+  "composer": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "Cecil Sharp",
+    "born": 1859,
+    "died": 1924,
+    "role": "collector"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Traditional English",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1911,
+   "where": "Cecil Sharp, English Folk-Carols (1911); collected 1909 from Mary Clayton, Chipping Campden"
+  },
+  "melody_version_note": "Sharp's Chipping Campden tune is the standard; other traditional tunes exist.",
+  "us_pd": "yes - 1911",
+  "eu_pd": "yes - Sharp d.1924 (Mary Clayton's death date unknown, but she is a source singer, not an author)",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/The_Holly_and_the_Ivy"
+  ],
+  "pd_scan": "https://imslp.org/wiki/English_Folk-Carols_(Sharp,_Cecil)",
+  "notes": "pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "in-the-bleak-midwinter": {
+  "title": "In the Bleak Midwinter",
+  "melody_name": "Cranham",
+  "composer": [
+   {
+    "name": "Gustav Holst",
+    "born": 1874,
+    "died": 1934,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Christina Rossetti",
+    "born": 1830,
+    "died": 1894,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1906,
+   "where": "The English Hymnal (1906); poem 1872 (Scribner's Monthly)"
+  },
+  "melody_version_note": "Holst 'Cranham' (hymn) - NOT Harold Darke's 1909 anthem (Darke d.1976, not EU-PD).",
+  "us_pd": "yes - 1906",
+  "eu_pd": "yes - Holst d.1934, Rossetti d.1894",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/In_the_Bleak_Midwinter"
+  ],
+  "pd_scan": "https://imslp.org/wiki/In_the_Bleak_Midwinter_(Holst,_Gustav)",
+  "notes": "The jc ABC file is a 6/8 'jig' re-barring (header: 'originally 4/4, 16 bars') - pitches usable, rhythm NOT. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "good-christian-men-rejoice": {
+  "title": "Good Christian Men, Rejoice (In dulci jubilo)",
+  "melody_name": "In dulci jubilo",
+  "composer": [
+   {
+    "name": "Traditional German (medieval)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Heinrich Seuse (attributed)",
+    "born": null,
+    "died": null,
+    "role": "original words (Latin/German)"
+   },
+   {
+    "name": "John Mason Neale",
+    "born": 1818,
+    "died": 1866,
+    "role": "English paraphrase"
+   }
+  ],
+  "first_published": {
+   "year": 1533,
+   "where": "tune in Joseph Klug's Geistliche Lieder (1533); Neale's 'Good Christian Men, Rejoice' 1853"
+  },
+  "melody_version_note": "Neale's 1853 version follows the Piae Cantiones (1582) rhythm and has a slightly different tune shape from the German Lutheran form and Pearsall's 1837 setting.",
+  "us_pd": "yes - 1533/1853",
+  "eu_pd": "yes - Neale d.1866",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/In_dulci_jubilo"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Piae_Cantiones_(Anonymous)",
+  "notes": "Mutopia file is Bach's organ chorale prelude BWV 608 (melody in canon) - weak reference. Neale 1853 date from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "once-in-royal-davids-city": {
+  "title": "Once in Royal David's City",
+  "melody_name": "Irby",
+  "composer": [
+   {
+    "name": "Henry John Gauntlett",
+    "born": 1805,
+    "died": 1876,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Cecil Frances Alexander",
+    "born": 1818,
+    "died": 1895,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1849,
+   "where": "poem in Hymns for Little Children (1848); Gauntlett set it to music the following year"
+  },
+  "melody_version_note": "Same tune US/UK; Willcocks descant/last-verse arrangement is copyrighted - avoid.",
+  "us_pd": "yes - 1849",
+  "eu_pd": "yes - Gauntlett d.1876, Alexander d.1895",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Once_in_Royal_David%27s_City"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Once_in_Royal_David%27s_City_(Gauntlett,_Henry_John)",
+  "notes": "Life dates of Gauntlett/Alexander from general knowledge (Mutopia header confirms Gauntlett 1805-1876). pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "santa-lucia": {
+  "title": "Santa Lucia",
+  "melody_name": "",
+  "composer": [
+   {
+    "name": "Unknown (Neapolitan traditional; some sources credit A. Longo, 1835)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "Teodoro Cottrau",
+    "born": 1827,
+    "died": 1879,
+    "role": "publisher/adapter"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Teodoro Cottrau",
+    "born": 1827,
+    "died": 1879,
+    "role": "Italian words (translation from Neapolitan)"
+   }
+  ],
+  "first_published": {
+   "year": 1849,
+   "where": "published by the Cottrau firm, Naples, 1849, as a barcarola"
+  },
+  "melody_version_note": "Same tune; Scandinavian Lucia-day lyrics are later and separate (Swedish/Norwegian texts may still be copyrighted).",
+  "us_pd": "yes - 1849",
+  "eu_pd": "yes - Cottrau d.1879; composer unknown/early",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Santa_Lucia_(song)"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Santa_Lucia_(Cottrau,_Teodoro)",
+  "notes": "Wikipedia: Cottrau is often miscredited as composer; he was the translator/publisher. Swedish-lyrics caveat from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "up-on-the-housetop": {
+  "title": "Up on the Housetop",
+  "melody_name": "",
+  "composer": [
+   {
+    "name": "Benjamin Hanby",
+    "born": 1833,
+    "died": 1867,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Benjamin Hanby",
+    "born": 1833,
+    "died": 1867,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1866,
+   "where": "written c.1864; first published as 'Santa Claus' in Our Song Birds vol. 4 'The Dove', Root & Cady, Chicago, Oct 1866 (also Chapel Gems for Sunday Schools, 1866, pp.108-109) per hymnsandcarolsofchristmas.com; Wikipedia only says 'Our Song Birds' by Root & Cady"
+  },
+  "melody_version_note": "Same tune US/UK; the original 1866 words differ from today's ('Upon the house, no delay, no pause').",
+  "us_pd": "yes - 1866",
+  "eu_pd": "yes - Hanby d.1867",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Up_on_the_Housetop",
+   "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/up_on_the_housetop.htm"
+  ],
+  "pd_scan": "https://imslp.org/wiki/Up_on_the_Housetop_(Hanby,_Benjamin_Russel)",
+  "notes": "No Wikipedia <score>, not on Mutopia, not in jc's ABC folder; only reference is a MIDI sequenced by Douglas D. Anderson from 'A Victorian Carol Book' (2006) p.75. Hanby dates from general knowledge. pd_scan: unverified: IMSLP work page found via IMSLP search API; IMSLP page itself is behind a bot check, so edition years were not checked."
+ },
+ "jolly-old-saint-nicholas": {
+  "title": "Jolly Old Saint Nicholas",
+  "melody_name": "",
+  "composer": [
+   {
+    "name": "James Ramsey Murray",
+    "born": 1841,
+    "died": 1905,
+    "role": "composer (generally believed; credited in 1874 print)"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Emily Huntington Miller",
+    "born": 1833,
+    "died": 1913,
+    "role": "original words (poem 'Lilly's Secret', 1865)"
+   }
+  ],
+  "first_published": {
+   "year": 1874,
+   "where": "music first published in School Chimes, A New School Music Book (Cleveland: S. Brainard's Sons, 1874), p. 43, credited to Murray; also Franklin Square Song Collection No. 1 (1881, J. P. McCaskey), which cites the Brainard publication"
+  },
+  "melody_version_note": "The commonly sung tune is the one printed in 1874/1881. Ray Smith/Vaughn Horton 1949 and Ray Conniff 1962 versions have added copyrighted words - avoid.",
+  "us_pd": "yes - music printed 1874",
+  "eu_pd": "yes - Murray d.1905, Miller d.1913 (McCaskey, if ever credited, d.1935 - still <=1955)",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Jolly_Old_Saint_Nicholas",
+   "https://imslp.org/wiki/Jolly_Old_Saint_Nicholas_(Pierpont,_James)",
+   "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/jolly_old_st_nicholas.htm"
+  ],
+  "pd_scan": null,
+  "notes": "KEY QUESTION - melody: Wikipedia: 'The music is generally believed to have been written by James R. Murray'; first publication 1874 School Chimes (S. Brainard's Sons, p.43) crediting Murray. Dissent: piano.org says 20th-c. songbooks list words and tune as anonymous/traditional and treats 1874 as earliest confirmed print. IMSLP lists it under 'Pierpont, James' with lyricist Hanby and first publication 1881 - that attribution is unsupported elsewhere. Lyric claims for Hanby or McCaskey (McCaskey 1867 family claim: 'no known evidence'). McCaskey dates (1837-1935) from general knowledge. hymnsandcarolsofchristmas.com confirms: Sheet Music: James R. Murray, School Chimes (Cleveland: S. Brainard's Sons, 1874), No. 86, p. 43. Only machine-readable reference: MIDI from hymnsandcarolsofchristmas.com (no <score>, not on Mutopia, not in jc ABC folder)."
+ },
+ "ode-to-joy": {
+  "title": "Ode to Joy",
+  "melody_name": "Ode to Joy theme (Symphony No. 9, 4th movement; Anthem of Europe)",
+  "composer": [
+   {
+    "name": "Ludwig van Beethoven",
+    "born": 1770,
+    "died": 1827,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Friedrich Schiller",
+    "born": 1759,
+    "died": 1805,
+    "role": "original words (German poem 'An die Freude', 1785)"
+   }
+  ],
+  "first_published": {
+   "year": 1826,
+   "where": "Symphony No. 9 completed/premiered 1824, score published 1826 (Schott) - publication year from general knowledge, not in fetched text; Schiller poem published 1786 in Thalia"
+  },
+  "melody_version_note": "The 16-bar diatonic theme as used for the Anthem of Europe; usually given in D or G major in simple quarter notes.",
+  "us_pd": "yes - composed 1824, published 1820s",
+  "eu_pd": "yes - Beethoven d. 1827, Schiller d. 1805",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Ode_to_Joy",
+   "https://en.wikipedia.org/wiki/Anthem_of_Europe"
+  ],
+  "pd_scan": null,
+  "notes": "Anthem of Europe article has no score block."
+ },
+ "twinkle-twinkle-little-star": {
+  "title": "Twinkle, Twinkle, Little Star",
+  "melody_name": "Ah! vous dirai-je, maman",
+  "composer": [
+   {
+    "name": "Anonymous (French traditional melody)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Jane Taylor",
+    "born": 1783,
+    "died": 1824,
+    "role": "original words ('The Star')"
+   }
+  ],
+  "first_published": {
+   "year": 1761,
+   "where": "melody published in France 1761; poem in 'Rhymes for the Nursery', London 1806"
+  },
+  "melody_version_note": "Standard French melody (same as ABC song / Baa Baa Black Sheep), C major in most children's books.",
+  "us_pd": "yes - melody 1761, words 1806",
+  "eu_pd": "yes - anonymous 18th-c. melody; Jane Taylor d. 1824",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+   "https://en.wikipedia.org/wiki/Jane_Taylor_(poet)"
+  ],
+  "pd_scan": null,
+  "notes": "The article 'Ah! vous dirai-je, maman' also contains a score block (not saved)."
+ },
+ "mary-had-a-little-lamb": {
+  "title": "Mary Had a Little Lamb",
+  "melody_name": "'Merrily we roll along' tune (chorus of 'Goodnight, Ladies')",
+  "composer": [
+   {
+    "name": "Anonymous / traditional (modern tune)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Sarah Josepha Hale",
+    "born": 1788,
+    "died": 1879,
+    "role": "original words"
+   },
+   {
+    "name": "John Roulstone",
+    "born": null,
+    "died": null,
+    "role": "original words (disputed claim to first lines)"
+   }
+  ],
+  "first_published": {
+   "year": 1830,
+   "where": "words published by Sarah Josepha Hale, Boston 1830; Lowell Mason set it in 1831 (different, now unused tune)"
+  },
+  "melody_version_note": "Commonly sung to the 'Merrily We Roll Along' tune (E D C D E E E); Lowell Mason's 1831 setting has fallen out of use.",
+  "us_pd": "yes - words 1830; tune is the 19th-c. 'Merrily we roll along' chorus of 'Goodnight, Ladies' (1867)",
+  "eu_pd": "yes - Hale d. 1879; tune traditional/anonymous",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+   "https://en.wikipedia.org/wiki/Sarah_Josepha_Hale",
+   "https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_(song)"
+  ],
+  "pd_scan": null,
+  "notes": "No reference: no score on Wikipedia, no Mutopia match. Do not confuse with the 1935 Merrie Melodies song 'Merrily We Roll Along' (copyrighted)."
+ },
+ "hot-cross-buns": {
+  "title": "Hot Cross Buns",
+  "melody_name": null,
+  "composer": [
+   {
+    "name": "Traditional (English street cry)",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "Traditional",
+    "born": null,
+    "died": null,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1733,
+   "where": "street cry recorded in Poor Robin's Almanack 1733; later printed as nursery rhyme (18th c.)"
+  },
+  "melody_version_note": "Wikipedia notes several melody variants, two widely used; the beginner-instrument version is the three-note E-D-C (here as B-A-G) tune.",
+  "us_pd": "yes - traditional, 18th century",
+  "eu_pd": "yes - traditional, no known author",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Hot_Cross_Buns_(song)"
+  ],
+  "pd_scan": null,
+  "notes": "Check which of the variants in the block matches the familiar three-note tune before transcribing."
+ },
+ "amazing-grace": {
+  "title": "Amazing Grace",
+  "melody_name": "New Britain",
+  "composer": [
+   {
+    "name": "Anonymous (American folk hymn tune 'New Britain')",
+    "born": null,
+    "died": null,
+    "role": "composer"
+   },
+   {
+    "name": "William Walker",
+    "born": null,
+    "died": null,
+    "role": "compiler (joined words and tune, Southern Harmony 1835)"
+   }
+  ],
+  "lyricist": [
+   {
+    "name": "John Newton",
+    "born": 1725,
+    "died": 1807,
+    "role": "original words"
+   }
+  ],
+  "first_published": {
+   "year": 1779,
+   "where": "words in Olney Hymns 1779; tune 'New Britain' in Virginia Harmony 1831 (per Mutopia header); words+tune together 1835 (Southern Harmony)"
+  },
+  "melody_version_note": "New Britain, pentatonic 3/4, G major in both references.",
+  "us_pd": "yes - 1779 / 1831 / 1835",
+  "eu_pd": "yes - Newton d. 1807; tune anonymous early 19th c.",
+  "fact_sources": [
+   "https://en.wikipedia.org/wiki/Amazing_Grace"
+  ],
+  "pd_scan": null,
+  "notes": "Wikipedia has no separate 'New Britain (hymn tune)' article. Walker/Excell dates not fetched."
+ }
+}

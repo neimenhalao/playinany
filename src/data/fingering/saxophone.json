@@ -1,0 +1,414 @@
+{
+ "instrument": "saxophone",
+ "system": "Saxophone (alto, tenor, soprano and baritone share fingerings), written pitch, standard fingerings. \"octave\": true = left-thumb octave key pressed.",
+ "sources": [
+  "http://wfg.woodwind.org/sax/sax_bas_1.html",
+  "http://wfg.woodwind.org/sax/sax_bas_2.html",
+  "https://saxteacheruk.com/app/tools/sax.js"
+ ],
+ "holes": [
+  "L1",
+  "L2",
+  "L3",
+  "R1",
+  "R2",
+  "R3"
+ ],
+ "notes": {
+  "A#3": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "L4: low Bb key",
+    "R4: low C key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "B3": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "L4: low B key",
+    "R4: low C key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "C4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "R4: low C key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "C#4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "L4: low C# key",
+    "R4: low C key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "D4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "D#4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "R4: low Eb key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "E4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "F4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "F#4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "alt": "L1-3 + R1 + alternate F# key (right hand)",
+   "confidence": "high"
+  },
+  "G4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "G#4": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "half": [],
+   "extra": [
+    "L4: G# key"
+   ],
+   "octave": false,
+   "confidence": "high"
+  },
+  "A4": {
+   "closed": [
+    "L1",
+    "L2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "A#4": {
+   "closed": [
+    "L1"
+   ],
+   "half": [],
+   "extra": [
+    "R side key: Bb (side Bb)"
+   ],
+   "octave": false,
+   "alt": "Bis Bb: L1 + bis key (small key between L1 and L2); or \"1 and 1\": L1 + R1",
+   "confidence": "high"
+  },
+  "B4": {
+   "closed": [
+    "L1"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "confidence": "high"
+  },
+  "C5": {
+   "closed": [
+    "L2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "alt": "Side C: L1 + right-hand side C key",
+   "confidence": "high"
+  },
+  "C#5": {
+   "closed": [],
+   "half": [],
+   "extra": [],
+   "octave": false,
+   "alt": "All keys open (no octave key)",
+   "confidence": "high"
+  },
+  "D5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "alt": "Low D fingering + octave key",
+   "confidence": "high"
+  },
+  "D#5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "half": [],
+   "extra": [
+    "R4: low Eb key"
+   ],
+   "octave": true,
+   "confidence": "high"
+  },
+  "E5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "confidence": "high"
+  },
+  "F5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R1"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "confidence": "high"
+  },
+  "F#5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3",
+    "R2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "alt": "L1-3 + R1 + alternate F# key, + octave key",
+   "confidence": "high"
+  },
+  "G5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "confidence": "high"
+  },
+  "G#5": {
+   "closed": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "half": [],
+   "extra": [
+    "L4: G# key"
+   ],
+   "octave": true,
+   "confidence": "high"
+  },
+  "A5": {
+   "closed": [
+    "L1",
+    "L2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "confidence": "high"
+  },
+  "A#5": {
+   "closed": [
+    "L1"
+   ],
+   "half": [],
+   "extra": [
+    "R side key: Bb (side Bb)"
+   ],
+   "octave": true,
+   "alt": "Bis Bb (L1 + bis key) or L1 + R1, with octave key",
+   "confidence": "high"
+  },
+  "B5": {
+   "closed": [
+    "L1"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "confidence": "high"
+  },
+  "C6": {
+   "closed": [
+    "L2"
+   ],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "alt": "Side C: L1 + side C key, with octave key",
+   "confidence": "high"
+  },
+  "C#6": {
+   "closed": [],
+   "half": [],
+   "extra": [],
+   "octave": true,
+   "alt": "Octave key only",
+   "confidence": "high"
+  },
+  "D6": {
+   "closed": [],
+   "half": [],
+   "extra": [
+    "L palm key D"
+   ],
+   "octave": true,
+   "confidence": "high"
+  },
+  "D#6": {
+   "closed": [],
+   "half": [],
+   "extra": [
+    "L palm key D",
+    "L palm key Eb"
+   ],
+   "octave": true,
+   "confidence": "high"
+  },
+  "E6": {
+   "closed": [],
+   "half": [],
+   "extra": [
+    "L palm key D",
+    "L palm key Eb",
+    "R side key: high E"
+   ],
+   "octave": true,
+   "alt": "Alternatives with octave key: L1-3 + side high E key, or front F key + L2 + L3",
+   "confidence": "high"
+  },
+  "F6": {
+   "closed": [],
+   "half": [],
+   "extra": [
+    "L palm key D",
+    "L palm key Eb",
+    "L palm key F",
+    "R side key: high E"
+   ],
+   "octave": true,
+   "alt": "Front F: L2 + front F key (L1 touch), with octave key",
+   "confidence": "high"
+  }
+ },
+ "notes_on_conflicts": "WFG basic saxophone charts and the SaxTeacher UK interactive chart data (sax.js) agree on every note from Bb3 to F6. Both give side Bb (L1 L2 + right side Bb key) as the standard Bb/A#; many beginner method books introduce bis Bb or \"1 and 1\" instead, so these are noted in alt. Both list low Bb, low B and low C# with the right-hand low C key held as well. | Team correction 2026-11-30: side Bb is the B fingering (L1 only) plus the side Bb key; the research file had L1+L2 for A#4/A#5."
+}

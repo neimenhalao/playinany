@@ -1,0 +1,517 @@
+{
+  "instrument": "flute",
+  "system": "Boehm concert flute with C foot, standard (basic) fingerings. T = left thumb on the B-natural thumb key.",
+  "sources": [
+    "http://wfg.woodwind.org/flute/fl_bas_1.html",
+    "http://wfg.woodwind.org/flute/fl_bas_2.html",
+    "http://wfg.woodwind.org/flute/fl_bas_3.html",
+    "http://wfg.woodwind.org/flute/fl_fing.html",
+    "https://www.flutetunes.com/fingerings/basic-fingerings.php"
+  ],
+  "holes": [
+    "T",
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3"
+  ],
+  "notes": {
+    "C4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: low C roller (C-foot key)"
+      ],
+      "octave": false,
+      "alt": "Eb key up; right little finger on the low C roller of the foot joint",
+      "confidence": "high"
+    },
+    "C#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: low C# roller"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "D4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Eb key is lifted for low D (the only first-octave note from D up without it)",
+      "confidence": "high"
+    },
+    "D#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "E4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Trill fingering: R2 instead of R3",
+      "confidence": "high"
+    },
+    "G4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: G# key",
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A#4": {
+      "closed": [
+        "T",
+        "L1",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Thumb Bb lever instead of the B thumb key, with no right-hand finger (good in flat keys without B natural)",
+      "confidence": "high"
+    },
+    "B4": {
+      "closed": [
+        "T",
+        "L1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C5": {
+      "closed": [
+        "L1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C#5": {
+      "closed": [],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "No fingers except the Eb key (and the thumb off); the same fingering gives C#6",
+      "confidence": "high"
+    },
+    "D5": {
+      "closed": [
+        "T",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Like low D but lift L1; Eb key up",
+      "confidence": "high"
+    },
+    "D#5": {
+      "closed": [
+        "T",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Like low Eb but lift L1",
+      "confidence": "high"
+    },
+    "E5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as E4, overblown",
+      "confidence": "high"
+    },
+    "F5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as F4, overblown",
+      "confidence": "high"
+    },
+    "F#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as F#4, overblown",
+      "confidence": "high"
+    },
+    "G5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as G4, overblown",
+      "confidence": "high"
+    },
+    "G#5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: G# key",
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as G#4, overblown",
+      "confidence": "high"
+    },
+    "A5": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as A4, overblown",
+      "confidence": "high"
+    },
+    "A#5": {
+      "closed": [
+        "T",
+        "L1",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Thumb Bb lever instead of the B thumb key, no right-hand finger",
+      "confidence": "high"
+    },
+    "B5": {
+      "closed": [
+        "T",
+        "L1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as B4, overblown",
+      "confidence": "high"
+    },
+    "C6": {
+      "closed": [
+        "L1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as C5, overblown",
+      "confidence": "high"
+    },
+    "C#6": {
+      "closed": [],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Same fingering as C#5, overblown",
+      "confidence": "high"
+    },
+    "D6": {
+      "closed": [
+        "T",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "D#6": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: G# key",
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "E6": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F6": {
+      "closed": [
+        "T",
+        "L1",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F#6": {
+      "closed": [
+        "T",
+        "L1",
+        "L3",
+        "R3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G6": {
+      "closed": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Left thumb OFF",
+      "confidence": "high"
+    },
+    "G#6": {
+      "closed": [
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [
+        "L4: G# key",
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "alt": "Left thumb OFF and L1 up",
+      "confidence": "high"
+    },
+    "A6": {
+      "closed": [
+        "T",
+        "L2",
+        "R1"
+      ],
+      "half": [],
+      "extra": [
+        "R4: Eb key (D# key) down"
+      ],
+      "octave": false,
+      "confidence": "high"
+    }
+  },
+  "notes_on_conflicts": "The Woodwind Fingering Guide basic charts and the flutetunes.com basic chart agree on every note from C4 to A6, including the Eb (R4) key being up for D4 and D5 and down for all other notes from D#4 upward. A#4/A#5: both sources give two basic fingerings (R1 \"one-and-one\" with the B thumb key, or the thumb Bb lever with no RH finger); the R1 version is stored and the thumb Bb lever is noted in alt."
+}

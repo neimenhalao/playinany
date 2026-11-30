@@ -1,0 +1,30 @@
+// Public-domain log: songs held out (with reasons) and review notes for melody checks below 95 %.
+export const HELD_OUT = [
+  { title: 'We Wish You a Merry Christmas', status: 'Held out', reason: 'No printing of the familiar tune before 1931 has been found; the first known score is Arthur Warrell\'s arrangement (Oxford University Press, 1935). Not safely public domain in the USA.' },
+  { title: 'Carol of the Bells', status: 'Held out for review', reason: 'Leontovych\'s melody "Shchedryk" (1916) is public domain, but the English song is Peter Wilhousky\'s 1936 version (still protected). We hold it until we have checked note by note which parts are Leontovych\'s original.' },
+  { title: 'The Twelve Days of Christmas', status: 'Not added yet', reason: 'The usual tune is Frederic Austin\'s 1909 arrangement (Austin died 1952, so it is public domain in both regions). Planned for a later batch.' },
+  { title: 'Rudolph the Red-Nosed Reindeer, Frosty the Snowman, Let It Snow, White Christmas, Winter Wonderland, The Little Drummer Boy, Do You Hear What I Hear', status: 'Excluded', reason: 'Modern songs (1934 or later) that are still under copyright.' },
+  { title: 'Take Me Out to the Ball Game', status: 'Excluded until 2030', reason: 'Public domain in the USA (1908), but Albert Von Tilzer died in 1956 and Jack Norworth in 1959, so it is protected in the EU until 1 January 2030.' },
+  { title: 'Kookaburra', status: 'Excluded', reason: 'Written by Marion Sinclair in 1932 (died 1988); still under copyright.' },
+  { title: 'This Little Light of Mine', status: 'Excluded', reason: 'The familiar version is associated with Harry Dixon Loes (died 1965); authorship of the original is unclear.' },
+  { title: 'How Great Thou Art', status: 'Excluded', reason: 'The English hymn is Stuart K. Hine\'s 1949 version (died 1989).' },
+  { title: 'In the Bleak Midwinter (Darke setting)', status: 'Excluded', reason: 'Harold Darke\'s 1911 setting is protected in the EU (Darke died 1976). We use Gustav Holst\'s tune "Cranham" (1906).' },
+  { title: 'O Little Town of Bethlehem ("Forest Green")', status: 'Excluded', reason: 'The British tune is Ralph Vaughan Williams\'s arrangement (died 1958). We use the American tune "St. Louis" (Redner, 1868).' },
+];
+export const REVIEW = {
+  'jingle-bells': 'The Commons file contains only the refrain, and the ABC edition uses first and second endings where we write the repeat out. Pitches otherwise agree.',
+  'deck-the-halls': 'The reference uses a repeat sign for the first two lines; we write them out. Pitches agree.',
+  'o-christmas-tree': 'The reference uses a repeat sign and a slightly different rhythm in bar 1 (two quarter notes instead of dotted quarter + eighth).',
+  'god-rest-ye-merry-gentlemen': 'The references use a repeat sign for the first strain; we write it out. Pitches agree.',
+  'hark-the-herald-angels-sing': 'The Wikipedia score prints the repeated middle line only once and ends differently in its last bar; our version follows the usual hymnal melody.',
+  'the-first-noel': 'The Mutopia edition agrees 99 %. The Commons MIDI is a harmonised arrangement with small rhythmic differences in the refrain.',
+  'ding-dong-merrily-on-high': 'The reference prints the opening line once with a repeat; we write it out. Pitches agree.',
+  'angels-we-have-heard-on-high': 'The Wikipedia score is a four-part choral arrangement, not the melody alone.',
+  'auld-lang-syne': 'The Mutopia file is a guitar arrangement; the Wikipedia score uses a slightly different rhythm in some bars.',
+  'i-saw-three-ships': 'Both references print only the first half of the verse.',
+  'in-the-bleak-midwinter': 'The Wikipedia score is a different setting; the ABC edition (pitches) agrees 100 %.',
+  'good-christian-men-rejoice': 'The Wikipedia and Mutopia files are other arrangements (Bach organ chorale), not this melody alone.',
+  'o-come-all-ye-faithful': 'The Wikipedia score abbreviates the refrain; the Mutopia hymnal edition agrees 98 %.',
+  'we-three-kings': 'Small differences in the refrain between editions.',
+  'joy-to-the-world': 'The Mutopia hymnal file combines two voices on one staff, which confuses the comparison in one phrase.',
+};

@@ -1,0 +1,400 @@
+{
+  "instrument": "recorder",
+  "system": "Soprano (descant) recorder in C, baroque/English fingering, written pitch (sounds an octave higher). R3 and R4 are double holes; \"half\" on R3/R4 = only one small hole covered; \"half\" on T = thumb hole pinched (half-covered).",
+  "sources": [
+    "http://wfg.woodwind.org/recorder/rec_bas_1.html",
+    "http://wfg.woodwind.org/recorder/rec_bas_2.html",
+    "http://wfg.woodwind.org/recorder/rec_bas_3.html",
+    "http://wfg.woodwind.org/recorder/rec_fing.html",
+    "https://www.dolmetsch.com/textfingeringchart.htm",
+    "https://en.wikipedia.org/wiki/Recorder_(musical_instrument)#Basic_fingering"
+  ],
+  "holes": [
+    "T",
+    "L1",
+    "L2",
+    "L3",
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "notes": {
+    "C4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [
+        "R4"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "R4: cover only one of the two small holes",
+      "confidence": "high"
+    },
+    "D4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "D#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [
+        "R3"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "R3: cover only one of the two small holes",
+      "confidence": "high"
+    },
+    "E4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "F4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Baroque fork fingering (German-system recorders use T123|1--- instead)",
+      "confidence": "high"
+    },
+    "F#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2",
+        "R1",
+        "R2"
+      ],
+      "half": [
+        "R3"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "R3: one small hole only",
+      "confidence": "high"
+    },
+    "A4": {
+      "closed": [
+        "T",
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A#4": {
+      "closed": [
+        "T",
+        "L1",
+        "L3",
+        "R1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "B4": {
+      "closed": [
+        "T",
+        "L1"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "T + L2 + L3 (useful next to C5)",
+      "confidence": "high"
+    },
+    "C5": {
+      "closed": [
+        "T",
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C#5": {
+      "closed": [
+        "L1",
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Thumb only (T) in some passages next to C5",
+      "confidence": "high"
+    },
+    "D5": {
+      "closed": [
+        "L2"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "alt": "Thumb off, all other holes closed",
+      "confidence": "high"
+    },
+    "D#5": {
+      "closed": [
+        "L2",
+        "L3",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "E5": {
+      "closed": [
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R2"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "Same as E4 with the thumb hole pinched (half-covered)",
+      "confidence": "high"
+    },
+    "F5": {
+      "closed": [
+        "L1",
+        "L2",
+        "L3",
+        "R1",
+        "R3"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "Baroque fork fingering; R4 open",
+      "confidence": "high"
+    },
+    "F#5": {
+      "closed": [
+        "L1",
+        "L2",
+        "L3",
+        "R2"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G5": {
+      "closed": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "G#5": {
+      "closed": [
+        "L1",
+        "L2",
+        "R1"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A5": {
+      "closed": [
+        "L1",
+        "L2"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "A#5": {
+      "closed": [
+        "L1",
+        "L2",
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "Thumb pinched, L1 L2, R2 R3 (R1 open), as given in the Dolmetsch text chart",
+      "confidence": "medium"
+    },
+    "B5": {
+      "closed": [
+        "L1",
+        "L2",
+        "R1",
+        "R2"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C6": {
+      "closed": [
+        "L1",
+        "R1",
+        "R2"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "confidence": "high"
+    },
+    "C#6": {
+      "closed": [
+        "L1",
+        "L3",
+        "R1",
+        "R3"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [
+        "bell: close the end of the recorder (e.g. against the knee)"
+      ],
+      "octave": false,
+      "alt": "Wikipedia chart also closes R4; difficult note for beginners",
+      "confidence": "medium"
+    },
+    "D6": {
+      "closed": [
+        "L1",
+        "L3",
+        "R1",
+        "R3"
+      ],
+      "half": [
+        "T"
+      ],
+      "extra": [],
+      "octave": false,
+      "alt": "Some recorders need R4 closed or half-closed to be in tune (Wikipedia chart shows R4 closed)",
+      "confidence": "medium"
+    }
+  },
+  "notes_on_conflicts": "WFG (English-model lines), the Dolmetsch text chart and the Wikipedia table (itself based on the Dolmetsch chart) agree on C4-C6 except: A#5/Bb5 - WFG and Wikipedia give thumb pinched + L1 L2 + R1 R2 R3; the Dolmetsch text table gives thumb pinched + L1 L2 + R2 R3 (R1 open). The majority version is stored, Dolmetsch version in alt (medium). C#6 - WFG and Dolmetsch: R4 open + bell closed; Wikipedia also closes R4 (medium). D6 - WFG and Dolmetsch leave R4 open; Wikipedia closes R4 and notes it varies by instrument (medium). German-fingering differences (F4, F#4, G#4, F5, F#5) are ignored because baroque fingering was requested."
+}

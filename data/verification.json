@@ -1,0 +1,910 @@
+{
+ "checked": "2026-11-30",
+ "songs": {
+  "jingle-bells": [
+   {
+    "file": "jingle-bells-commons.mid",
+    "url": "https://commons.wikimedia.org/wiki/File:Jingle_Bells_refrain_vector.mid",
+    "kind": "midi",
+    "what": "refrain only (Wikimedia Commons)",
+    "license": "PD-old-auto-1923 (Commons file page)",
+    "independent": true,
+    "agreement": 51,
+    "coverage": 51,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "file": "jingle-bells-jcabc-2.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Jingle_Bells_1.abc",
+    "kind": "abc",
+    "what": "melody + 2 harmony voices, G, 4/4 (Ted Neil, abcusers 2002) - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": true,
+    "agreement": 0,
+    "coverage": 0,
+    "diffAt": []
+   },
+   {
+    "file": "jingle-bells-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Jingle_Bells_G.abc",
+    "kind": "abc",
+    "what": "melody with chords, G major, 2/4 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 78,
+    "coverage": 78,
+    "diffAt": [
+     5,
+     28,
+     74,
+     75,
+     76,
+     77,
+     78,
+     79,
+     80,
+     81,
+     82,
+     84
+    ]
+   }
+  ],
+  "silent-night": [
+   {
+    "file": "silent-night-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/GruberFX/stille-nacht/stille-nacht.ly",
+    "kind": "mutopia-ly",
+    "what": "guitar arrangement",
+    "license": "Creative Commons Attribution-ShareAlike 2.0",
+    "independent": true,
+    "agreement": 96,
+    "coverage": 100,
+    "diffAt": [
+     45
+    ]
+   },
+   {
+    "file": "silent-night-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Silent_Night ; https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht ; https://it.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht",
+    "kind": "wikipedia-lilypond",
+    "what": "7 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Silent_Night, https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht, https://it.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "deck-the-halls": [
+   {
+    "file": "deck-the-halls-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Deck_the_Halls.abc",
+    "kind": "abc",
+    "what": "melody in D and G - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 75,
+    "coverage": 75,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "o-come-all-ye-faithful": [
+   {
+    "file": "o-come-all-ye-faithful-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/WadeJF/adeste_fideles/adeste_fideles.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, Adeste Fideles",
+    "license": "Public Domain",
+    "independent": false,
+    "agreement": 98,
+    "coverage": 98,
+    "diffAt": [
+     23
+    ]
+   },
+   {
+    "file": "o-come-all-ye-faithful-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful ; https://it.wikipedia.org/wiki/Adeste_fideles",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/O_Come,_All_Ye_Faithful, https://it.wikipedia.org/wiki/Adeste_fideles. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 76,
+    "coverage": 100,
+    "diffAt": [
+     23,
+     35,
+     36,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   }
+  ],
+  "joy-to-the-world": [
+   {
+    "file": "joy-to-the-world-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/HandelGF/antioch/antioch.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, tune Antioch",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 79,
+    "coverage": 100,
+    "diffAt": [
+     39,
+     40
+    ]
+   },
+   {
+    "file": "joy-to-the-world-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Joy_to_the_World",
+    "kind": "wikipedia-lilypond",
+    "what": "1 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Joy_to_the_World. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "hark-the-herald-angels-sing": [
+   {
+    "file": "hark-the-herald-angels-sing-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Hark_the_Hearld_Angles_Sing_1.abc",
+    "kind": "abc",
+    "what": "V:1 melody + 2 harmony voices, G (Ted Neil, abcusers 2002) - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": true,
+    "agreement": 0,
+    "coverage": 0,
+    "diffAt": []
+   },
+   {
+    "file": "hark-the-herald-angels-sing-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing ; https://fr.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing, https://fr.wikipedia.org/wiki/Hark!_The_Herald_Angels_Sing. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 83,
+    "coverage": 84,
+    "diffAt": [
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     37,
+     38,
+     69,
+     70,
+     71,
+     72
+    ]
+   }
+  ],
+  "o-christmas-tree": [
+   {
+    "file": "o-christmas-tree-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/OTannenbaum_G.abc",
+    "kind": "abc",
+    "what": "melody, G, 3/4 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 75,
+    "coverage": 75,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "file": "o-christmas-tree-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/O_Tannenbaum ; https://de.wikipedia.org/wiki/O_Tannenbaum",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/O_Tannenbaum, https://de.wikipedia.org/wiki/O_Tannenbaum. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 25,
+    "coverage": 25,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "away-in-a-manger": [
+   {
+    "file": "away-in-a-manger-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/MurrayJR/mueller/mueller.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, tune Mueller",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "away-in-a-manger-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Away_in_a_Manger",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Away_in_a_Manger. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "god-rest-ye-merry-gentlemen": [
+   {
+    "file": "god-rest-ye-merry-gentlemen-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/God_Rest_Ye_Merry_Gentlemen.abc",
+    "kind": "abc",
+    "what": "melody, E minor - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 79,
+    "coverage": 79,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "file": "god-rest-ye-merry-gentlemen-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen ; https://de.wikipedia.org/wiki/God_Rest_You_Merry,_Gentlemen",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/God_Rest_Ye_Merry,_Gentlemen, https://de.wikipedia.org/wiki/God_Rest_You_Merry,_Gentlemen. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 79,
+    "coverage": 79,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "the-first-noel": [
+   {
+    "file": "the-first-noel-commons.mid",
+    "url": "https://commons.wikimedia.org/wiki/File:First_Nowell_stainer.mid",
+    "kind": "midi",
+    "what": "Stainer setting, from Bramley & Stainer 1879 book (Wikimedia Commons)",
+    "license": "PD-US (Commons file page)",
+    "independent": true,
+    "agreement": 76,
+    "coverage": 100,
+    "diffAt": [
+     12,
+     22,
+     32,
+     37,
+     47,
+     60,
+     69
+    ]
+   },
+   {
+    "file": "the-first-noel-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Traditional/first_noel/first_noel.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 99,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "o-little-town-of-bethlehem": [
+   {
+    "file": "o-little-town-of-bethlehem-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/RednerLH/st_louis/st_louis.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, tune St. Louis",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "o-little-town-of-bethlehem-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem ; https://fr.wikipedia.org/wiki/O_Little_Town_of_Bethlehem",
+    "kind": "wikipedia-lilypond",
+    "what": "4 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem, https://fr.wikipedia.org/wiki/O_Little_Town_of_Bethlehem. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "good-king-wenceslas": [
+   {
+    "file": "good-king-wenceslas-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Anonymous/GoodKingWenceslas/GoodKingWenceslas.ly",
+    "kind": "mutopia-ly",
+    "what": "voice, from Hutchins, Carols Old and Carols New (1916)",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "we-three-kings": [
+   {
+    "file": "we-three-kings-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/We_Three_Kings.abc",
+    "kind": "abc",
+    "what": "melody, E minor, 6/8 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "we-three-kings-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/We_Three_Kings ; https://de.wikipedia.org/wiki/Kings_of_Orient ; https://fr.wikipedia.org/wiki/We_Three_Kings",
+    "kind": "wikipedia-lilypond",
+    "what": "3 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/We_Three_Kings, https://de.wikipedia.org/wiki/Kings_of_Orient, https://fr.wikipedia.org/wiki/We_Three_Kings. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 93,
+    "coverage": 98,
+    "diffAt": [
+     32,
+     33,
+     58,
+     59
+    ]
+   }
+  ],
+  "angels-we-have-heard-on-high": [
+   {
+    "file": "angels-we-have-heard-on-high-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Angels_We_Have_Heard_On_High.abc",
+    "kind": "abc",
+    "what": "melody, D and C - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "angels-we-have-heard-on-high-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High ; https://de.wikipedia.org/wiki/Les_Anges_dans_nos_campagnes",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Angels_We_Have_Heard_on_High, https://de.wikipedia.org/wiki/Les_Anges_dans_nos_campagnes. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 51,
+    "coverage": 58,
+    "diffAt": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     21,
+     22,
+     23,
+     25
+    ]
+   }
+  ],
+  "ding-dong-merrily-on-high": [
+   {
+    "file": "ding-dong-merrily-on-high-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Ding_Dong_Merrily_on_High ; https://de.wikipedia.org/wiki/Ding!_Dong!_Merrily_on_High",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Ding_Dong_Merrily_on_High, https://de.wikipedia.org/wiki/Ding!_Dong!_Merrily_on_High. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 79,
+    "coverage": 79,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "what-child-is-this": [
+   {
+    "file": "what-child-is-this-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Traditional/greensleeves/greensleeves.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, tune Greensleeves",
+    "license": "Public Domain",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "what-child-is-this-wp.ly",
+    "url": "https://fr.wikipedia.org/wiki/Greensleeves",
+    "kind": "wikipedia-lilypond",
+    "what": "1 <score> block(s) verbatim from: https://fr.wikipedia.org/wiki/Greensleeves. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": null,
+    "coverage": null,
+    "diffAt": []
+   }
+  ],
+  "auld-lang-syne": [
+   {
+    "file": "auld-lang-syne-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Auld_Lang_Syne.abc",
+    "kind": "abc",
+    "what": "song melody, C - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "auld-lang-syne-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/HoretzkyF/horetzky31/horetzky31.ly",
+    "kind": "mutopia-ly",
+    "what": "classical guitar arrangement (Horetzky No. 31) - not a plain melody",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 47,
+    "coverage": 93,
+    "diffAt": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "file": "auld-lang-syne-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne ; https://de.wikipedia.org/wiki/Auld_Lang_Syne ; https://fr.wikipedia.org/wiki/Auld_Lang_Syne",
+    "kind": "wikipedia-lilypond",
+    "what": "3 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Auld_Lang_Syne, https://de.wikipedia.org/wiki/Auld_Lang_Syne, https://fr.wikipedia.org/wiki/Auld_Lang_Syne. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 72,
+    "coverage": 97,
+    "diffAt": [
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14,
+     15,
+     16,
+     24,
+     25
+    ]
+   }
+  ],
+  "i-saw-three-ships": [
+   {
+    "file": "i-saw-three-ships-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/I_Saw_Three_Ships_D.abc",
+    "kind": "abc",
+    "what": "melody, D, 6/8 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 71,
+    "coverage": 71,
+    "diffAt": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     23,
+     24,
+     25
+    ]
+   },
+   {
+    "file": "i-saw-three-ships-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/I_Saw_Three_Ships ; https://de.wikipedia.org/wiki/I_Saw_Three_Ships",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/I_Saw_Three_Ships, https://de.wikipedia.org/wiki/I_Saw_Three_Ships. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 65,
+    "coverage": 65,
+    "diffAt": [
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ]
+   }
+  ],
+  "o-come-o-come-emmanuel": [
+   {
+    "file": "o-come-o-come-emmanuel-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Traditional/veniemma/veniemma.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, Veni Emmanuel",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "o-come-o-come-emmanuel-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel",
+    "kind": "wikipedia-lilypond",
+    "what": "1 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "the-holly-and-the-ivy": [
+   {
+    "file": "the-holly-and-the-ivy-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Traditional/thehollyandtheivy/thehollyandtheivy.ly",
+    "kind": "mutopia-ly",
+    "what": "voice melody",
+    "license": "Public Domain",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "the-holly-and-the-ivy-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/The_Holly_and_the_Ivy",
+    "kind": "wikipedia-lilypond",
+    "what": "1 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/The_Holly_and_the_Ivy. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 98,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "in-the-bleak-midwinter": [
+   {
+    "file": "in-the-bleak-midwinter-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/In_the_Bleak_Midwinter_J_F.abc",
+    "kind": "abc",
+    "what": "Cranham re-barred as a 6/8 jig in F - pitches only, rhythm altered - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "in-the-bleak-midwinter-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/In_the_Bleak_Midwinter",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/In_the_Bleak_Midwinter. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 23,
+    "coverage": 23,
+    "diffAt": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  ],
+  "good-christian-men-rejoice": [
+   {
+    "file": "good-christian-men-rejoice-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Good_Christian_Men_Rejoice.abc",
+    "kind": "abc",
+    "what": "melody, F, 6/8 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "good-christian-men-rejoice-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV608/In_dulci_jubilo/In_dulci_jubilo.ly",
+    "kind": "mutopia-ly",
+    "what": "Bach organ chorale prelude BWV 608 (melody in canon) - weak reference",
+    "license": "Creative Commons Attribution-ShareAlike 2.5",
+    "independent": true,
+    "agreement": null,
+    "coverage": null,
+    "diffAt": []
+   },
+   {
+    "file": "good-christian-men-rejoice-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/In_dulci_jubilo ; https://fr.wikipedia.org/wiki/In_dulci_jubilo ; https://nl.wikipedia.org/wiki/In_dulci_jubilo",
+    "kind": "wikipedia-lilypond",
+    "what": "6 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/In_dulci_jubilo, https://fr.wikipedia.org/wiki/In_dulci_jubilo, https://nl.wikipedia.org/wiki/In_dulci_jubilo. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": true,
+    "agreement": 52,
+    "coverage": 71,
+    "diffAt": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21,
+     22,
+     23,
+     24
+    ]
+   }
+  ],
+  "once-in-royal-davids-city": [
+   {
+    "file": "once-in-royal-davids-city-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/GauntlettHJ/irby/irby.ly",
+    "kind": "mutopia-ly",
+    "what": "SATB hymn, tune Irby",
+    "license": "Public Domain",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "once-in-royal-davids-city-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Once_in_Royal_David's_City ; https://de.wikipedia.org/wiki/Once_in_Royal_David’s_City",
+    "kind": "wikipedia-lilypond",
+    "what": "2 <score> block(s) verbatim from: https://en.wikipedia.org/wiki/Once_in_Royal_David's_City, https://de.wikipedia.org/wiki/Once_in_Royal_David’s_City. Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "santa-lucia": [
+   {
+    "file": "santa-lucia-jcabc.abc",
+    "url": "https://trillian.mit.edu/~jc/music/abc/xmas/Santa_Lucia_G.abc",
+    "kind": "abc",
+    "what": "melody, G, 3/4 - John Chambers' ABC tune collection (trillian.mit.edu)",
+    "license": "none stated by source",
+    "independent": true,
+    "agreement": 98,
+    "coverage": 98,
+    "diffAt": [
+     11
+    ]
+   },
+   {
+    "file": "santa-lucia-wp.ly",
+    "url": "https://it.wikipedia.org/wiki/Santa_Lucia_(brano_musicale)",
+    "kind": "wikipedia-lilypond",
+    "what": "1 <score> block(s) verbatim from: https://it.wikipedia.org/wiki/Santa_Lucia_(brano_musicale). Each block preceded by a \"% source:\" comment line; blocks separated by a line %%%%. Check each block (melody-only vs SATB, key) before comparing.",
+    "license": "CC BY-SA 4.0 (Wikipedia article text)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "up-on-the-housetop": [
+   {
+    "file": "up-on-the-housetop-hcoc.mid",
+    "url": "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/MIDI/Up_On_The_Housetop_75.mid",
+    "kind": "midi",
+    "what": "MIDI sequenced by Douglas D. Anderson from A Victorian Carol Book (2006) p.75 (hymnsandcarolsofchristmas.com)",
+    "license": "none stated (site says used with permission)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "jolly-old-saint-nicholas": [
+   {
+    "file": "jolly-old-saint-nicholas-hcoc.mid",
+    "url": "http://www.hymnsandcarolsofchristmas.com/Hymns_and_Carols/MIDI/Jolly_Old_St_Nicholas_75.mid",
+    "kind": "midi",
+    "what": "MIDI sequenced by Douglas D. Anderson (hymnsandcarolsofchristmas.com), from A Victorian Carol Book (2006) p.75 per site",
+    "license": "none stated (site says used with permission)",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "ode-to-joy": [
+   {
+    "file": "ode-to-joy-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Ode_to_Joy",
+    "kind": "wikipedia-lilypond",
+    "what": "melody only, G major, the familiar theme (1 block)",
+    "license": "Wikipedia content CC BY-SA 4.0; melody itself PD",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "twinkle-twinkle-little-star": [
+   {
+    "file": "twinkle-twinkle-little-star-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+    "kind": "wikipedia-lilypond",
+    "what": "melody only with first-verse lyrics, C major, 4/4",
+    "license": "Wikipedia content CC BY-SA 4.0; melody PD",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "mary-had-a-little-lamb": [],
+  "hot-cross-buns": [
+   {
+    "file": "hot-cross-buns-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Hot_Cross_Buns_(song)",
+    "kind": "wikipedia-lilypond",
+    "what": "melody only, from the 'Melodies' section (variant(s) in C major, 4/4)",
+    "license": "Wikipedia content CC BY-SA 4.0; melody PD",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ],
+  "amazing-grace": [
+   {
+    "file": "amazing-grace-mutopia.ly",
+    "url": "https://www.mutopiaproject.org/ftp/Anonymous/new_britain/new_britain.ly",
+    "kind": "mutopia-ly",
+    "what": "New Britain hymn tune, SATB (Steve Dunlop, source cyberhymnal.org)",
+    "license": "Public Domain (as stated in Mutopia header)",
+    "independent": true,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   },
+   {
+    "file": "amazing-grace-wp.ly",
+    "url": "https://en.wikipedia.org/wiki/Amazing_Grace",
+    "kind": "wikipedia-lilypond",
+    "what": "PianoStaff: melody (violin MIDI) plus accompaniment, G major 3/4",
+    "license": "Wikipedia content CC BY-SA 4.0; melody PD",
+    "independent": false,
+    "agreement": 100,
+    "coverage": 100,
+    "diffAt": []
+   }
+  ]
+ }
+}
