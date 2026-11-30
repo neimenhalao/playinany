@@ -83,7 +83,7 @@ Maks 1–2 vekstpunkter per dag; test før publisering.
 9. **OG-bilde** per låt (enkelt SVG → PNG) for deling.
 
 ## Status
-- **2026-11-30: MVP bygget og publisert som forhåndsvisning** på https://neimenhalao.github.io/playinany/ (NOINDEX). 31 låter (26 jul/nyttår + 5 nybegynner/klassisk/salme), 17 instrumenter, 140 sider. 40 automatiske tester grønne. Testet i Browser-panelet: notevisning, instrumentbytte (alle 17), avspilling med markør, løkke, lærerlenke (`?k=Bb`), klassesett-utskrift (5 stemmer), mobil 375 px uten horisontal rulling.
+- **2026-11-30: MVP bygget og publisert som forhåndsvisning** på https://neimenhalao.github.io/playinany/ (NOINDEX). 31 låter (26 jul/nyttår + 5 nybegynner/klassisk/salme), 17 instrumenter, 140 sider. 41 automatiske tester grønne (inkl. test mot ødelagt tegnkoding). Testet i Browser-panelet: notevisning, instrumentbytte (alle 17), avspilling med markør, løkke, lærerlenke (`?k=Bb`), klassesett-utskrift (5 stemmer), mobil 375 px uten horisontal rulling.
 - **Venter på:** domenekjøp (eier), GoatCounter-konto (COO), Search Console (eier, TXT).
 
 ## Kjente begrensninger
