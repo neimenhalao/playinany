@@ -7,7 +7,7 @@ import os from 'node:os';
 
 const root = path.resolve(process.env.OUT_DIR || path.join(os.tmpdir(), 'playinany-dist'));
 const port = Number(process.env.PORT || process.argv[2] || 4350);
-const BP = process.env.BASE_PATH ?? '/playinany';
+const BP = process.env.BASE_PATH || '/playinany';
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8' };
 createServer(async (req, res) => {
   let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
