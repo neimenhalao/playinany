@@ -67,3 +67,8 @@ test('every note in every part has a fingering (within the allowed range)', () =
   }
   assert.deepEqual([...new Set(missing)].slice(0, 20), []);
 });
+
+test('no broken character encoding (mojibake) in source files', () => {
+  const files = ['tools/build.mjs', 'site/js/app.js', 'site/css/style.css', 'src/lib/music.js', 'src/lib/instruments.js', 'src/lib/fingerchart.js', 'src/data/pdlog.js', ...readdirSync('src/songs').map((f) => 'src/songs/' + f)];
+  for (const f of files) assert.ok(!/â€|Ã[\u0080-¿]|﻿/.test(readFileSync(f, 'utf8')), f);
+});
