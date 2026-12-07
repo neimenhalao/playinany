@@ -248,7 +248,23 @@ const songItem = (s, inst) => `<li><a href="${inst ? instLink(s.slug, inst) : `/
 {
   const cl = [['Home', '/'], ['Christmas', '/christmas/']];
   const list = SONGS.filter((s) => s.cat === 'christmas');
-  await write('christmas/index.html', layout({ title: `Free Christmas Sheet Music for Any Instrument | ${NAME}`, description: `${list.length} traditional Christmas carols in the public domain for trumpet, flute, clarinet, sax, violin, recorder and more – with note names, play-along and free PDF.`, canonical: '/christmas/', ld: [crumbLd(cl)], body: `${crumbs(cl)}<h1>Christmas sheet music for any instrument</h1><p class="lead">${list.length} traditional carols and New Year songs. All of them are in the public domain in the US and Europe – no modern songs, no paid arrangements.</p><ul class="grid">${list.map((s) => songItem(s)).join('')}</ul>
+  // Matrix: every Christmas song that has its own indexable instrument page, with direct links (helps crawling and ranking in December).
+  const mCols = INSTRUMENTS.filter((i) => list.some((s) => INDEXSET.has(`${s.slug}/${i.id}`)));
+  const mRows = list.filter((s) => mCols.some((i) => INDEXSET.has(`${s.slug}/${i.id}`)));
+  const matrix = `<div class="tablewrap"><table><thead><tr><th>Carol</th>${mCols.map((i) => `<th>${esc(i.name)}</th>`).join('')}</tr></thead><tbody>${mRows.map((s) => `<tr><td><a href="/songs/${s.slug}/">${esc(s.title)}</a></td>${mCols.map((i) => `<td>${INDEXSET.has(`${s.slug}/${i.id}`) ? `<a href="/songs/${s.slug}/${i.id}/" title="${esc(s.title)} – ${esc(i.name)} sheet music">${esc(i.name)}</a>` : `<a href="/songs/${s.slug}/?i=${i.id}">${esc(i.name)}</a>`}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // Per instrument: the easiest carols in that instrument's own written key.
+  const LEVEL = { Easy: 0, Moderate: 1, Harder: 2 };
+  const perInst = INSTRUMENTS.map((inst) => {
+    const ranked = list.map((s) => { const p = partFor(s, inst, bestShift(s, inst)); return { s, p, lvl: difficulty(p) }; })
+      .sort((a, b) => LEVEL[a.lvl] - LEVEL[b.lvl] || a.p.range.span - b.p.range.span).slice(0, 8);
+    return `<h3>Easy Christmas songs for ${esc(inst.name)}</h3><ul class="grid">${ranked.map(({ s, p, lvl }) => `<li><a href="${instLink(s.slug, inst.id)}">${esc(s.title)}<small>${lvl} · written in ${keyLabel(p.writtenKey)}</small></a></li>`).join('')}<li><a href="/instruments/${inst.id}/"><b>All ${esc(inst.name)} songs →</b></a></li></ul>`;
+  }).join('\n');
+  const itemList = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Christmas sheet music for any instrument', itemListElement: list.map((s, k) => ({ '@type': 'ListItem', position: k + 1, url: `${BASE}/songs/${s.slug}/`, name: s.title })) };
+  await write('christmas/index.html', layout({ title: `Free Christmas Sheet Music for Any Instrument | ${NAME}`, description: `${list.length} traditional Christmas carols in the public domain for trumpet, flute, clarinet, sax, violin, recorder and more – with note names, play-along and free PDF.`, canonical: '/christmas/', ld: [crumbLd(cl), itemList], body: `${crumbs(cl)}<h1>Christmas sheet music for any instrument</h1><p class="lead">${list.length} traditional carols and New Year songs. All of them are in the public domain in the US and Europe – no modern songs, no paid arrangements.</p><ul class="grid">${list.map((s) => songItem(s)).join('')}</ul>
+<h2>Popular carols for band and orchestra instruments</h2><p>Each link opens a part written for that instrument – already transposed for B♭ and E♭ instruments – with note names, a fingering chart, play-along and a free PDF.</p>${matrix}
+<h2>Easiest Christmas songs for your instrument</h2><p>Sorted from easiest, based on the range, the biggest jump, the key and the number of accidentals in each instrument's own part. Good picks for a first Christmas concert or for playing carols at home.</p>
+${perInst}
+<h2>Playing carols with a mixed group</h2><p>Flutes, clarinets, saxes and trumpets all read different keys. Open any carol, choose a concert key under <b>Teacher link</b> and send one link: every player picks their instrument and gets a part that sounds in the same key. You can also print a class set with one page per instrument. <a href="/teacher/">How the teacher link works</a>.</p>
 <h2>By instrument</h2><ul class="grid">${INSTRUMENTS.map((i) => `<li><a href="/instruments/${i.id}/">${esc(i.name)}</a></li>`).join('')}</ul>` }));
 }
 
