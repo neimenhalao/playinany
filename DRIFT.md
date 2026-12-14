@@ -71,6 +71,22 @@ Maks 1–2 vekstpunkter per dag; test før publisering.
 | Skolestart USA | august–september | nybegynnerpakke per instrument, lærerlenke-landingsside | 2027-07-01 |
 | Jul 2027 | oktober–desember | 50+ julelåter, flere instrumentsider der Search Console viser etterspørsel | 2027-10-01 |
 
+## Kamp om synlighet
+Neste mottrekk (øverst = først):
+- [ ] **Låtsider for jul:** skriv «free PDF», «easy» og toneart i beskrivelsen, og vis de første taktene som bilde øverst. Haster: toppen er over 24.12.
+- [ ] **Flute «Joy to the World»:** vis notenavnene under notene («notes» i søket betyr ofte bokstaver/fingersetting), og nevn det i beskrivelsen.
+- [ ] **Once in Royal David's City:** samleside per låt som lenker til alle instrumentene, siden søket ikke nevner instrument.
+
+### 2026-12-14
+Search Console 28 dager (data til 12.12). Google søkt 14.12 med gl=us, uten personlig tilpasning. Snittplass siste 7 dager 12,4 (13,2 forrige mandag).
+| Søk | Visn. / klikk | Plass (SC) | Plass i Google 14.12 | Over oss |
+|---|---|---|---|---|
+| o come all ye faithful violin sheet music | 33 / 2 | 8,6 | ikke blant de 8 første | MuseScore, michaelkravchuk.com, violinsheetmusic.org, JW Pepper |
+| joy to the world flute notes | 18 / 0 | 6,4 | ikke blant de 7 første | MuseScore, flutenotes.ph, flutetunes.com, christmasmusicsongs.com |
+| once in royal david's city sheet music free | 15 / 0 | 9,3 | ikke blant de 8 første | hymnary.org, rootham.org, MuseScore, gracemusic.us |
+- **Hva de gjør bedre:** MuseScore er med på alle tre. Nettsteder for ett instrument (flutetunes, violinsheetmusic) har instrumentet i domenet og i tittelen, og «free» i tittelen.
+- **Her slår vi dem:** øvingsspiller og samme låt for 17 instrumenter. Klikkraten er 4,1 %, høyt for plass 12.
+
 ## Backlogg (prioritert)
 1. **Flere låter (mål 60–100):** neste porsjoner (maks 5 per fil): Für Elise, Canon in D (tema), Minuet in G (Petzold), Eine kleine Nachtmusik (tema), Vivaldi «Våren» (tema), In the Hall of the Mountain King, New World Largo, Danny Boy (Londonderry Air), O Canada (melodi), My Country 'Tis of Thee, America the Beautiful, Star-Spangled Banner, Nearer My God to Thee, Jesus Loves Me, Frère Jacques, London Bridge, Row Row Row Your Boat, Lightly Row, Au clair de la lune, Pop Goes the Weasel, Happy Birthday (PD USA 2016/EU 2017), The Twelve Days of Christmas (Austin 1909). Bruk referanser fra forrige økt der de finnes, og logg ærlig.
 2. **Kontroll mot skanninger:** for de 10 mest besøkte låtene, sammenlign tone for tone med en IMSLP-/Hymnary-/LoC-skanning fra før 1931 (manuelt i nettleser) og oppdater PD-loggen («kontrollert mot skanning av …, dato»).
