@@ -73,10 +73,14 @@ Maks 1–2 vekstpunkter per dag; test før publisering.
 
 ## Kamp om synlighet
 Neste mottrekk (øverst = først):
-- [ ] **Nybegynnerlåter med bokstavnavn:** «hot cross buns» og «mary had a little lamb» på fiolin, klarinett, trompet, saksofon. Vis notenavnene (bokstaver) under notene på siden, synlig uten klikk, og ta «with letters» og «free PDF» med i tittel og beskrivelse. Har visninger hele året, mens julelåtene faller nå. **Måles 2027-01-25.**
-- [ ] **Samleside per nybegynnerlåt** som lenker til alle instrumentene, bare hvis den ikke finnes fra før.
+- [x] **Nybegynnerlåter med bokstavnavn** (gjort 2026-12-28, `1113145` + `625fa56`). **Måles 2027-01-25.**
+  - **Før:** bokstavene sto alt under notene, men bare via JavaScript, og var ca. 9 px høye på mobil. Bokstavlinja i HTML lå langt nede og fulgte ikke med ved instrumentbytte. Tittelen sa «Free, with Note Names».
+  - **Nå:** «… Sheet Music with Letters – Free PDF» i tittel, H1 («with Letters») og beskrivelse på de 19 instrumentsidene for Hot Cross Buns, Mary Had a Little Lamb og Twinkle. På alle låt- og instrumentsider: bokstavlinje i HTML rett under notene som følger instrument og toneart, og to takter per linje på mobil. PDF = nettleserens «Save as PDF»; bokstavene er med (sjekket).
+  - **Utgangspunkt (Search Console 20.–26.12):** «hot cross buns violin sheet music» 16 visn. / 0 klikk, plass 21,9; «hot cross buns violin notes with letters» 5 / 0, plass 9,4. Klarinett, trompet, saksofon og «mary had a little lamb»: ingen tall notert.
+  - **Fasit:** `tests/letters.test.mjs` sjekker 3 låter × 17 instrumenter i alle 12 konserttonearter.
+- [x] **Samleside per nybegynnerlåt:** finnes fra før (`/songs/hot-cross-buns/` osv.) og lenker til alle 17 instrumentene. Lenkemålene testes nå automatisk (2026-12-28).
 - [ ] **Låtsider for jul:** skriv «free PDF», «easy» og toneart i beskrivelsen, og vis de første taktene som bilde øverst. Haster: toppen er over 24.12.
-- [ ] **Flute «Joy to the World»:** vis notenavnene under notene («notes» i søket betyr ofte bokstaver/fingersetting), og nevn det i beskrivelsen.
+- [ ] **Flute «Joy to the World»:** notenavnene vises under notene og i HTML (2026-12-28). Gjenstår: nevn «letters» i tittel og beskrivelse, helst etter målingen 2027-01-25.
 - [ ] **Once in Royal David's City:** samleside per låt som lenker til alle instrumentene, siden søket ikke nevner instrument.
 
 ### 2026-12-28
@@ -109,10 +113,13 @@ Search Console 28 dager (data til 12.12). Google søkt 14.12 med gl=us, uten per
 7. **Duett/akkompagnement:** enkel pianoakkompagnement (egne akkorder) i avspillingen.
 8. **Transponeringstabeller og verktøy** (B/Es/F-tabell, blankt notepapir) som egne sider.
 9. **OG-bilde** per låt (enkelt SVG → PNG) for deling.
+10. **Kortere utskrift:** Print / PDF gir 3 sider (noter, grep, om låten, lenker). Skjul alt etter grepstabellen, så det blir 1 side.
+11. **Bjelker på åttendedeler:** notene skrives med løse faner (f.eks. takt 3 i Hot Cross Buns); grupper dem per slag i `writeAbc`.
 
 ## Status
 - **2026-11-30: MVP bygget og publisert som forhåndsvisning** på https://neimenhalao.github.io/playinany/ (NOINDEX). 31 låter (26 jul/nyttår + 5 nybegynner/klassisk/salme), 17 instrumenter, 140 sider. 41 automatiske tester grønne (inkl. test mot ødelagt tegnkoding). Testet i Browser-panelet: notevisning, instrumentbytte (alle 17), avspilling med markør, løkke, lærerlenke (`?k=Bb`), klassesett-utskrift (5 stemmer), mobil 375 px uten horisontal rulling.
 - **2026-12-07 (vekstøkt, jul):** playinany.com svarer 200, robots tillater alt. `/christmas/` styrket uten ny URL/tittel: matrise med direkte lenker til alle 52 indekserte jul × instrument-sider, «Easy Christmas songs for …» (8 letteste per instrument, alle 17), avsnitt om lærerlenke for blandet besetning, ItemList-JSON-LD. 41 tester grønne.
+- **2026-12-28 (vekstøkt, bokstavnavn):** se «Kamp om synlighet». Bygget setter nå versjon på modulimportene. Uten det kunne en nettleser med gammel cache miste notene etter en publisering; det kunne skje i noen minutter mellom `1113145` og `625fa56`. 44 tester grønne.
 - **Venter på:** domenekjøp (eier), GoatCounter-konto (COO), Search Console (eier, TXT).
 
 ## Kjente begrensninger
