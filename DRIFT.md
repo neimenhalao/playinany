@@ -73,9 +73,21 @@ Maks 1–2 vekstpunkter per dag; test før publisering.
 
 ## Kamp om synlighet
 Neste mottrekk (øverst = først):
+- [ ] **Nybegynnerlåter med bokstavnavn:** «hot cross buns» og «mary had a little lamb» på fiolin, klarinett, trompet, saksofon. Vis notenavnene (bokstaver) under notene på siden, synlig uten klikk, og ta «with letters» og «free PDF» med i tittel og beskrivelse. Har visninger hele året, mens julelåtene faller nå. **Måles 2027-01-25.**
+- [ ] **Samleside per nybegynnerlåt** som lenker til alle instrumentene, bare hvis den ikke finnes fra før.
 - [ ] **Låtsider for jul:** skriv «free PDF», «easy» og toneart i beskrivelsen, og vis de første taktene som bilde øverst. Haster: toppen er over 24.12.
 - [ ] **Flute «Joy to the World»:** vis notenavnene under notene («notes» i søket betyr ofte bokstaver/fingersetting), og nevn det i beskrivelsen.
 - [ ] **Once in Royal David's City:** samleside per låt som lenker til alle instrumentene, siden søket ikke nevner instrument.
+
+### 2026-12-28
+Search Console siste 7 dager (20.–26.12). Google søkt 28.12 uten personlig tilpasning (norske søk fra Bergen, engelske med gl=us). Snittplass 11,3 (9,3 den 23.12). Visningene faller etter jul: 344 (23.12) → 102 (26.12).
+| Søk | Visn. / klikk (7 d) | Plass (SC) | Plass i Google 28.12 | Over oss |
+|---|---|---|---|---|
+| silent night trumpet sheet music | 18 / 0 | 9,7 | ikke blant de 7 første | MuseScore, capotastomusic, JW Pepper, tonestro, 8notes |
+| hot cross buns violin sheet music | 16 / 0 | 21,9 | ikke blant de 7 første | MuseScore, tonestro, learnstrings, violinspiration |
+| hot cross buns violin notes with letters | 5 / 0 | 9,4 | ikke blant de 7 første | MuseScore, tonestro, schoolnotes, 8notes |
+- **Hva de gjør bedre:** tonestro.com og 8notes.com går igjen på flere søk, med instrument, nivå («easy», «beginners») og «free» i tittelen.
+- **Mulighet:** mange søk har «with letters» («jingle bells clarinet notes with letters» 1 klikk på 9 visninger, «hot cross buns clarinet sheet music with letters»). Ingen av de 7 øverste på «hot cross buns violin notes with letters» har «letters» i tittelen.
 
 ### 2026-12-14
 Search Console 28 dager (data til 12.12). Google søkt 14.12 med gl=us, uten personlig tilpasning. Snittplass siste 7 dager 12,4 (13,2 forrige mandag).
