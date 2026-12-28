@@ -36,6 +36,11 @@ await cp('src/lib', path.join(OUT, 'js/lib'), { recursive: true });
 await cp('node_modules/abcjs/dist/abcjs-basic-min.js', path.join(OUT, 'js/abcjs-basic-min.js'));
 await writeFile(path.join(OUT, 'js/fingering.js'), `export default ${JSON.stringify(Object.fromEntries(Object.entries(FING).map(([k, v]) => [k, { holes: v.holes, notes: v.notes }])))};\n`);
 const V = Date.now().toString(36);
+// Version the module imports too: otherwise a browser can combine a new app.js with a cached old lib/music.js and show no score.
+for (const f of ['js/app.js', ...(await readdir(path.join(OUT, 'js/lib'))).map((n) => 'js/lib/' + n)]) {
+  const p = path.join(OUT, f);
+  await writeFile(p, (await readFile(p, 'utf8')).replace(/(from\s+'\.[^'?]+\.js)'/g, `$1?v=${V}'`));
+}
 
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const jsonld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;

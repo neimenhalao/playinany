@@ -71,6 +71,9 @@ test('built beginner pages: letters are in the HTML and match the title and the 
       assert.match(html, /<title>[^<]*with Letters – Free PDF<\/title>/);
       assert.ok(html.includes(`with letters under every note (${answer(slug, key).split(' | ').slice(0, 2).join(' | ')} …)`), `${slug}/${id} description`);
     }
+    // every module import carries the build version, so a new app.js never runs with an old cached module
+    for (const f of ['app.js', 'lib/instruments.js', 'lib/fingerchart.js']) assert.doesNotMatch(readFileSync(path.join(out, 'js', f), 'utf8'), /from\s+'\.[^'?]+\.js'/, f);
+    assert.match(readFileSync(path.join(out, 'js/app.js'), 'utf8'), /from '\.\/lib\/music\.js\?v=\w+'/);
     // the song page links to every instrument, and every link target exists
     for (const slug of Object.keys(DEGREES)) {
       const html = readFileSync(path.join(out, 'songs', slug, 'index.html'), 'utf8');
