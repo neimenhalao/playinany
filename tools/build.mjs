@@ -7,7 +7,7 @@ import os from 'node:os';
 import { SONGS } from '../src/songs/index.js';
 import { INDEXED } from '../src/data/indexed.js';
 import { HELD_OUT, REVIEW } from '../src/data/pdlog.js';
-import { parseAbc, keyLabel, noteName, bars, rangeOf, biggestLeap, chromaticNotes, keyFifths, INTERVAL_NAMES, notesOnly, midiName } from '../src/lib/music.js';
+import { parseAbc, keyLabel, noteName, bars, rangeOf, biggestLeap, chromaticNotes, keyFifths, INTERVAL_NAMES, notesOnly, midiName, letterLine } from '../src/lib/music.js';
 import { INSTRUMENTS, BY_ID, partFor, bestShift, fingering } from '../src/lib/instruments.js';
 import { fingerChart, fingerCell } from '../src/lib/fingerchart.js';
 
@@ -114,9 +114,6 @@ function difficulty(part) {
   const score = r.span / 12 + leap / 9 + acc / 6 + (shortest < 240 ? 0.8 : 0) + Math.abs(keyFifths(part.writtenKey)) / 4 + (part.soft ? 0.5 : 0);
   return score < 1.6 ? 'Easy' : score < 2.6 ? 'Moderate' : 'Harder';
 }
-function letterLine(part) {
-  return bars(part.tokens).map((b) => b.items.filter((t) => t.t === 'note').map((t, k, arr) => (k > 0 && arr[k - 1].tie ? '–' : noteName(t.step, t.alter))).join(' ')).join(' | ');
-}
 function tips(song, inst, part) {
   const out = [];
   const r = part.range;
@@ -144,6 +141,7 @@ function tips(song, inst, part) {
 }
 
 function interactive(song, inst, staticPart) {
+  const letterPart = staticPart || partFor(song, inst, bestShift(song, inst));
   return `<div id="classBanner" class="banner" hidden>Your teacher shared this tune in concert <b id="classKey"></b>. Pick your instrument below – everyone plays together in the same key.</div>
 <div class="controls noprint">
 <label>Instrument <select id="inst" aria-label="Instrument"></select></label>
@@ -160,6 +158,9 @@ function interactive(song, inst, staticPart) {
 <p id="inst-note" class="muted"></p>
 <div id="score" class="score" aria-label="Sheet music"><noscript><p>Turn on JavaScript to see and play the sheet music. The note names are listed below.</p></noscript></div>
 <p id="status" class="muted" role="status"></p>
+<section id="letterBox"><h2 id="letters-title">${esc(song.title)} letter notes for ${esc(inst.short)}</h2>
+<p class="letters" id="letters">${esc(letterLine(letterPart.tokens))}</p></section>
+<p class="muted noprint">To keep a copy, press <b>Print / PDF</b> and choose “Save as PDF”. The letters under the notes are included.</p>
 <h2 id="fing-title">${esc(inst.name)} fingering for the notes in this song</h2>
 <div id="fing" class="fing">${staticPart ? fingerChart(inst, staticPart.tokens, FING, (t) => noteName(t.step, t.alter, { octave: true })) : ''}</div>`;
 }
@@ -221,19 +222,24 @@ ${songData(s)}`;
     const iurl = `/songs/${s.slug}/${inst.id}/`;
     const icl = [['Home', '/'], ['Songs', '/songs/'], [s.title, url], [inst.name, iurl]];
     const diff = difficulty(part);
+    // Beginner songs: people search for "… sheet music with letters". The letters are under the notes on screen and in print.
+    const beginner = s.cat === 'school';
+    const title = beginner ? `${s.title} ${inst.name} Sheet Music with Letters – Free PDF` : `${s.title} ${inst.name} Sheet Music – Free, with Note Names | ${NAME}`;
+    const description = beginner
+      ? `${s.title} sheet music for ${inst.long || inst.short} with letters under every note (${letterLine(part.tokens).split(' | ').slice(0, 2).join(' | ')} …). ${keyLabel(part.writtenKey)}, ${inst.short} fingering chart, play-along and free PDF to print.`
+      : `Free ${s.title} sheet music for ${inst.long || inst.name} in ${keyLabel(part.writtenKey)}: note names, ${inst.short} fingering chart, play-along with tempo and loop, and a free printable PDF.`;
     const ibody = `${crumbs(icl)}
-<h1>${esc(s.title)} – ${esc(inst.name)} Sheet Music</h1>
-<p class="lead">Free ${esc(inst.long || inst.name)} part with note names and a fingering chart for every note in the tune. Written in ${keyLabel(part.writtenKey)}${inst.pitch !== 'C' || inst.iv[1] % 12 ? ` (concert ${keyLabel(part.concertKey)})` : ''}. Difficulty: ${diff}.</p>
+<h1>${esc(s.title)} – ${esc(inst.name)} Sheet Music${beginner ? ' with Letters' : ''}</h1>
+<p class="lead">Free ${esc(inst.long || inst.name)} part with ${beginner ? 'the letter name under every note' : 'note names'} and a fingering chart for every note in the tune. Written in ${keyLabel(part.writtenKey)}${inst.pitch !== 'C' || inst.iv[1] % 12 ? ` (concert ${keyLabel(part.concertKey)})` : ''}. Difficulty: ${diff}.</p>
 ${interactive(s, inst, part)}
 <h2>Practice notes for ${esc(inst.short)}</h2><ul>${tips(s, inst, part).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
-<h2>Note names (${esc(inst.short)}, written)</h2><p class="letters">${esc(letterLine(part))}</p>
 ${teacherBox()}
 <h2>About the tune</h2><p>${esc(s.about)}</p>
 ${pdBox(s)}
 ${otherInstruments(s, inst.id)}
 <div id="printParts"></div>
 ${songData(s)}`;
-    await write(`songs/${s.slug}/${inst.id}/index.html`, layout({ title: `${s.title} ${inst.name} Sheet Music – Free, with Note Names | ${NAME}`, description: `Free ${s.title} sheet music for ${inst.long || inst.name} in ${keyLabel(part.writtenKey)}: note names, ${inst.short} fingering chart, play-along with tempo and loop, and a free printable PDF.`, canonical: iurl, body: ibody, ld: [crumbLd(icl), compositionLd(s, iurl)], bodyAttr: ` data-inst="${inst.id}"`, scripts: appScripts }));
+    await write(`songs/${s.slug}/${inst.id}/index.html`, layout({ title, description, canonical: iurl, body: ibody, ld: [crumbLd(icl), compositionLd(s, iurl)], bodyAttr: ` data-inst="${inst.id}"`, scripts: appScripts }));
   }
 }
 function parseKeyObj(k) { const m = /^([A-G])([b#]?)(m?)/.exec(k); return { letter: m[1], alter: m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0, mode: m[3] ? 'min' : 'maj' }; }

@@ -1,6 +1,6 @@
 // Song page: instrument picker, written part, letter names, fingering, playback (abcjs + Web Audio),
 // practice loop, print/PDF and the teacher link (one URL, every student picks an instrument, same concert key).
-import { parseAbc, writeAbc, keyLabel, noteName, bars, TPQ, parseMeter, keyFifths } from './lib/music.js';
+import { parseAbc, writeAbc, keyLabel, noteName, letterLine, bars, TPQ, parseMeter, keyFifths } from './lib/music.js';
 import { INSTRUMENTS, BY_ID, partFor, bestShift, bestClassShift, shiftForConcertTonic } from './lib/instruments.js';
 import { fingerChart } from './lib/fingerchart.js';
 import FING from './fingering.js';
@@ -27,13 +27,26 @@ function savePref(v) { try { localStorage.setItem('pia-inst', v); } catch { /* p
 
 function shiftNow(inst) { return classTonic ? shiftForConcertTonic(song, classTonic) : bestShift(song, inst); }
 
+// Phones: two bars per line, so the notes and the letters under them are big enough to read. Print always uses the wide layout.
+const phone = window.matchMedia('(max-width: 600px)');
+let printing = false;
+
+function drawScore() {
+  const inst = BY_ID[instId];
+  const narrow = phone.matches && !printing;
+  const abc = writeAbc(part.tokens, { title: '', meter: song.meter, key: part.writtenKey, clef: inst.clef, tempo, letters, barsPerLine: narrow ? 2 : 4 });
+  const opts = { responsive: 'resize', add_classes: true, paddingtop: 0, paddingbottom: 10, clickListener: onNoteClick, staffwidth: narrow ? 380 : 740 };
+  if (inst.id === 'guitar') opts.tablature = [{ instrument: 'guitar', label: '' }];
+  visual = window.ABCJS.renderAbc('score', abc, opts)[0];
+}
+
 function render() {
   const inst = BY_ID[instId];
   part = partFor(song, inst, shiftNow(inst));
-  const abc = writeAbc(part.tokens, { title: '', meter: song.meter, key: part.writtenKey, clef: inst.clef, tempo, letters, barsPerLine: 4 });
-  const opts = { responsive: 'resize', add_classes: true, paddingtop: 0, paddingbottom: 10, clickListener: onNoteClick, staffwidth: 740 };
-  if (inst.id === 'guitar') opts.tablature = [{ instrument: 'guitar', label: '' }];
-  visual = window.ABCJS.renderAbc('score', abc, opts)[0];
+  drawScore();
+  $('letters').textContent = letterLine(part.tokens);
+  $('letters-title').textContent = `${song.title} letter notes for ${inst.short}`;
+  $('letterBox').hidden = !letters;
   const ck = keyLabel(part.concertKey), wk = keyLabel(part.writtenKey);
   $('keyinfo').innerHTML = inst.pitch === 'C' && inst.iv[1] % 12 === 0
     ? `Key: <b>${wk}</b>` : `Written key for ${inst.short}: <b>${wk}</b> <span class="muted">(sounds in ${ck}, concert pitch)</span>`;
@@ -171,7 +184,11 @@ function printParts(ids) {
   goat('print-class');
   setTimeout(() => { window.print(); }, 300);
 }
-window.addEventListener('afterprint', () => document.body.classList.remove('printing-parts'));
+window.addEventListener('beforeprint', () => { if (phone.matches && part) { stop(); printing = true; drawScore(); } });
+window.addEventListener('afterprint', () => {
+  document.body.classList.remove('printing-parts');
+  if (printing) { printing = false; drawScore(); }
+});
 
 // ---------- wiring ----------
 function init() {
@@ -203,6 +220,7 @@ function init() {
     if (!params.get('i')) sel.focus();
   }
   render();
+  phone.addEventListener('change', () => { if (!printing) { stop(); drawScore(); } });
 }
 function syncUrl() {
   const p = new URLSearchParams(location.search);

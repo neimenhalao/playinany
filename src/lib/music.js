@@ -218,6 +218,11 @@ export function noteName(step, alter, { octave = false, unicode = true } = {}) {
   const acc = alter === 1 ? (unicode ? '♯' : '#') : alter === -1 ? (unicode ? '♭' : 'b') : alter === 2 ? (unicode ? '𝄪' : '##') : alter === -2 ? (unicode ? '𝄫' : 'bb') : '';
   return letterOf(step) + acc + (octave ? octaveOf(step) : '');
 }
+// Written letter names bar by bar, e.g. "E D C | E D C". A note tied to the one before it is shown as "–".
+export function letterLine(tokens) {
+  let tied = false;
+  return bars(tokens).map((b) => b.items.filter((t) => t.t === 'note').map((t) => { const s = tied ? '–' : noteName(t.step, t.alter); tied = t.tie; return s; }).join(' ')).join(' | ');
+}
 const SHARP_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 export const midiName = (m) => SHARP_NAMES[m % 12] + (Math.floor(m / 12) - 1);
 
